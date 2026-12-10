@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://appartement-pyrenees-aspin.netlify.app/</loc><changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://appartement-pyrenees-aspin.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appartement-pyrenees-aspin.netlify.app/en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://appartement-pyrenees-aspin.netlify.app/es.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://appartement-pyrenees-aspin.netlify.app/it.html"/>
+  </url>
+  <url><loc>https://appartement-pyrenees-aspin.netlify.app/en.html</loc><changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://appartement-pyrenees-aspin.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appartement-pyrenees-aspin.netlify.app/en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://appartement-pyrenees-aspin.netlify.app/es.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://appartement-pyrenees-aspin.netlify.app/it.html"/>
+  </url>
+  <url><loc>https://appartement-pyrenees-aspin.netlify.app/es.html</loc><changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://appartement-pyrenees-aspin.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appartement-pyrenees-aspin.netlify.app/en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://appartement-pyrenees-aspin.netlify.app/es.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://appartement-pyrenees-aspin.netlify.app/it.html"/>
+  </url>
+  <url><loc>https://appartement-pyrenees-aspin.netlify.app/it.html</loc><changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://appartement-pyrenees-aspin.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appartement-pyrenees-aspin.netlify.app/en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://appartement-pyrenees-aspin.netlify.app/es.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://appartement-pyrenees-aspin.netlify.app/it.html"/>
+  </url>
+</urlset>

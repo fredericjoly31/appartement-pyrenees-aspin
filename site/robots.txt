@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://appartement-pyrenees-aspin.netlify.app/sitemap.xml
