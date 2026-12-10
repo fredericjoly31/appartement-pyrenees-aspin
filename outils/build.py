@@ -67,6 +67,17 @@ COMMON_KEYS = [
   ('a5', 'Oui, les animaux sont acceptés.'),
   ('q6', 'Comment réserver en direct ?'),
   ('a6', 'Écrivez-nous à frederic.joly@ethikk-immo.fr ou appelez le 06 15 53 51 99 : nous vous indiquons les disponibilités et réservons directement avec vous, sans frais de plateforme. La réservation en ligne sera bientôt disponible.'),
+  ('ideas_h', '<h2>Idées de séjour</h2>'),
+  ('idea1_href', 'href="pelerinage-lourdes-hebergement-groupe.html"'),
+  ('idea2_href', 'href="sejour-ski-famille-pyrenees.html"'),
+  ('idea3_href', 'href="hebergement-groupe-pyrenees.html"'),
+  ('idea1_h', '<h3>Pèlerinage en groupe</h3>'),
+  ('idea2_h', '<h3>Ski en famille</h3>'),
+  ('idea3_h', '<h3>Hébergement de groupe</h3>'),
+  ('idea1_p', "<p>Jusqu'à 10 pèlerins réunis, à environ 10 minutes du Sanctuaire.</p>"),
+  ('idea2_p', "<p>Hautacam, Luz Ardiden et Cauterets à moins d'une heure de route.</p>"),
+  ('idea3_p', '<p>Retrouvailles, amis, randonnée et vélo dans les Pyrénées.</p>'),
+  ('idea_more', '<span>Découvrir →</span>'),
   ('mail_btn', '>Nous écrire</a>'),
   ('phone', '>06 15 53 51 99</a>'),
   ('h2_book', 'Réservez en direct votre appartement à Lourdes'),
@@ -106,6 +117,7 @@ COMMON_KEYS = [
 
 TR = {
  'en': {
+  'ideas_h': '<h2>Holiday ideas</h2>', 'idea1_href': 'href="en-lourdes-pilgrimage-group-accommodation.html"', 'idea2_href': 'href="en-family-ski-holiday-pyrenees.html"', 'idea3_href': 'href="en-group-accommodation-pyrenees.html"', 'idea1_h': '<h3>Group pilgrimage</h3>', 'idea2_h': '<h3>Family ski holiday</h3>', 'idea3_h': '<h3>Group accommodation</h3>', 'idea1_p': '<p>Up to 10 pilgrims together, about 10 minutes from the Sanctuary.</p>', 'idea2_p': '<p>Hautacam, Luz Ardiden and Cauterets less than an hour away.</p>', 'idea3_p': '<p>Reunions, friends, hiking and cycling in the Pyrenees.</p>', 'idea_more': '<span>Discover →</span>',
   'phone': '>+33 6 15 53 51 99</a>',
   'mail_btn': '>Email us</a>',
   'nav_map': '>See on the map</a>', 'h2_map': '<h2>See on the map</h2>', 'map_p': 'The apartment is in Aspin-en-Lavedan, a few minutes south of Lourdes, on the road into the Argelès-Gazost valley.', 'map_open': '>Open in Google Maps</a>', 'map_dir': '>Directions</a>', 'map_title': 'data-title="Google Maps location of the apartment"', 'map_aria': 'aria-label="Location map of the apartment between Lourdes and Argelès-Gazost"', 'map_sanct': '>Sanctuary</text>', 'map_apt': '>The apartment</text>',
@@ -170,6 +182,7 @@ TR = {
   's7d': "'Cable car from La Mongie, observatory at 2,877 m.'",
  },
  'es': {
+  'ideas_h': '<h2>Ideas de estancia</h2>', 'idea1_href': 'href="es-peregrinacion-lourdes-alojamiento-grupo.html"', 'idea2_href': 'href="es-vacaciones-esqui-familia-pirineos.html"', 'idea3_href': 'href="es-alojamiento-grupos-pirineos.html"', 'idea1_h': '<h3>Peregrinación en grupo</h3>', 'idea2_h': '<h3>Esquí en familia</h3>', 'idea3_h': '<h3>Alojamiento para grupos</h3>', 'idea1_p': '<p>Hasta 10 peregrinos juntos, a unos 10 minutos del Santuario.</p>', 'idea2_p': '<p>Hautacam, Luz Ardiden y Cauterets a menos de una hora.</p>', 'idea3_p': '<p>Reuniones, amigos, senderismo y bicicleta en los Pirineos.</p>', 'idea_more': '<span>Descubrir →</span>',
   'phone': '>+33 6 15 53 51 99</a>',
   'mail_btn': '>Escríbanos</a>',
   'nav_map': '>Ver en el mapa</a>', 'h2_map': '<h2>Ver en el mapa</h2>', 'map_p': 'El apartamento está en Aspin-en-Lavedan, a pocos minutos al sur de Lourdes, en la carretera del valle de Argelès-Gazost.', 'map_open': '>Abrir en Google Maps</a>', 'map_dir': '>Cómo llegar</a>', 'map_title': 'data-title="Ubicación del apartamento en Google Maps"', 'map_aria': 'aria-label="Plano de situación del apartamento entre Lourdes y Argelès-Gazost"', 'map_sanct': '>Santuario</text>', 'map_apt': '>El apartamento</text>',
@@ -234,6 +247,7 @@ TR = {
   's7d': "'Teleférico desde La Mongie, observatorio a 2.877 m.'",
  },
  'it': {
+  'ideas_h': '<h2>Idee di soggiorno</h2>', 'idea1_href': 'href="it-pellegrinaggio-lourdes-alloggio-gruppo.html"', 'idea2_href': 'href="it-vacanza-sci-famiglia-pirenei.html"', 'idea3_href': 'href="it-alloggio-gruppi-pirenei.html"', 'idea1_h': '<h3>Pellegrinaggio in gruppo</h3>', 'idea2_h': '<h3>Sci in famiglia</h3>', 'idea3_h': '<h3>Alloggio per gruppi</h3>', 'idea1_p': '<p>Fino a 10 pellegrini insieme, a circa 10 minuti dal Santuario.</p>', 'idea2_p': "<p>Hautacam, Luz Ardiden e Cauterets a meno di un'ora.</p>", 'idea3_p': '<p>Riunioni, amici, escursioni e bici nei Pirenei.</p>', 'idea_more': '<span>Scopri →</span>',
   'phone': '>+33 6 15 53 51 99</a>',
   'mail_btn': '>Scriveteci</a>',
   'nav_map': '>Vedi sulla mappa</a>', 'h2_map': '<h2>Vedi sulla mappa</h2>', 'map_p': "L'appartamento si trova ad Aspin-en-Lavedan, a pochi minuti a sud di Lourdes, sulla strada della valle di Argelès-Gazost.", 'map_open': '>Apri in Google Maps</a>', 'map_dir': '>Indicazioni</a>', 'map_title': 'data-title="Posizione dell\'appartamento su Google Maps"', 'map_aria': 'aria-label="Mappa della posizione dell\'appartamento tra Lourdes e Argelès-Gazost"', 'map_sanct': '>Santuario</text>', 'map_apt': ">L'appartamento</text>",
