@@ -319,6 +319,13 @@ try:
     TR.update(TR_MORE)
 except FileNotFoundError:
     pass
+exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'tr_v3.py'), encoding='utf-8').read())
+_d = dict(COMMON_KEYS)
+for _k, _fr in KEYS_V3:
+    _d[_k] = _fr
+COMMON_KEYS = list(_d.items())
+for _l, _v in TR_V3.items():
+    TR[_l].update(_v)
 
 # Les textes de la FAQ apparaissent aussi en JSON (données structurées) : on les remplace partout.
 errors = []

@@ -9,6 +9,15 @@ DOMAIN = 'https://appartement-pyrenees-aspin.netlify.app'
 MAIL = 'frederic.joly@ethikk-immo.fr'
 TEL = '+33615535199'
 HOME = {'fr': 'index.html', 'en': 'en.html', 'es': 'es.html', 'it': 'it.html', 'de': 'de.html', 'ru': 'ru.html', 'hi': 'hi.html'}
+MENU = {
+ 'fr': ('Menu', 'Activités', 'Idées de séjour', 'Infos pratiques', 'Questions'),
+ 'en': ('Menu', 'Activities', 'Holiday ideas', 'Practical info', 'FAQ'),
+ 'es': ('Menú', 'Actividades', 'Ideas de estancia', 'Información práctica', 'Preguntas'),
+ 'it': ('Menu', 'Attività', 'Idee di soggiorno', 'Info pratiche', 'Domande'),
+ 'de': ('Menü', 'Aktivitäten', 'Reiseideen', 'Praktische Infos', 'Fragen'),
+ 'ru': ('Меню', 'Активный отдых', 'Идеи для отдыха', 'Полезная информация', 'Вопросы'),
+ 'hi': ('मेन्यू', 'गतिविधियाँ', 'यात्रा के सुझाव', 'उपयोगी जानकारी', 'प्रश्न'),
+}
 NAMES = {'fr': 'Français', 'en': 'English', 'es': 'Español', 'it': 'Italiano', 'de': 'Deutsch', 'ru': 'Русский', 'hi': 'हिन्दी'}
 LOCALE = {'fr': 'fr_FR', 'en': 'en_GB', 'es': 'es_ES', 'it': 'it_IT', 'de': 'de_DE', 'ru': 'ru_RU', 'hi': 'hi_IN'}
 LANGS = ['fr', 'en', 'es', 'it', 'de', 'ru', 'hi']
@@ -26,25 +35,25 @@ UI = {
  'fr': dict(back="L'appartement", photos='Photos', map='Voir sur la carte', news='Actualités', book='Réserver', lang='Langue',
             guests='voyageurs', rooms='chambres', baths='salles de bain', area='de surface',
             cta='Demander les disponibilités', faq='Questions fréquentes', gallery="L'appartement en images",
-            contact_h='Demandez vos dates', contact_p="La réservation en ligne arrive très bientôt. En attendant, écrivez-nous ou appelez-nous : nous vous répondons rapidement et réservons directement avec vous, sans frais de plateforme.",
+            contact_h='Demandez vos dates', contact_p="La réservation en ligne arrive très bientôt. En attendant, écrivez-nous ou appelez-nous : nous vous répondons rapidement et réservons directement avec vous, 15 % moins cher que sur les plateformes.",
             mail='Nous écrire', tel='06 15 53 51 99', more='Nos idées de séjour', home='Accueil', see_apt="Découvrir l'appartement",
             foot='Hébergement groupe et famille près de Lourdes', hosts='Vos hôtes : Frédéric, Florent et Vincent', addr="8 route d'Argelès, 65100 Aspin-en-Lavedan"),
  'en': dict(back='The apartment', photos='Photos', map='See on the map', news='News', book='Book', lang='Language',
             guests='guests', rooms='bedrooms', baths='bathrooms', area='floor area',
             cta='Ask for availability', faq='Frequently asked questions', gallery='The apartment in pictures',
-            contact_h='Ask for your dates', contact_p='Online booking is coming very soon. In the meantime, email or call us: we reply quickly and book directly with you, with no platform fees.',
+            contact_h='Ask for your dates', contact_p='Online booking is coming very soon. In the meantime, email or call us: we reply quickly and book directly with you, 15% cheaper than on booking platforms.',
             mail='Email us', tel='+33 6 15 53 51 99', more='Holiday ideas', home='Home', see_apt='Discover the apartment',
             foot='Group and family accommodation near Lourdes', hosts='Your hosts: Frédéric, Florent and Vincent', addr="8 route d'Argelès, 65100 Aspin-en-Lavedan, France"),
  'es': dict(back='El apartamento', photos='Fotos', map='Ver en el mapa', news='Noticias', book='Reservar', lang='Idioma',
             guests='huéspedes', rooms='dormitorios', baths='baños', area='de superficie',
             cta='Consultar disponibilidad', faq='Preguntas frecuentes', gallery='El apartamento en imágenes',
-            contact_h='Consulte sus fechas', contact_p='La reserva en línea llegará muy pronto. Mientras tanto, escríbanos o llámenos: le respondemos rápidamente y reservamos directamente con usted, sin comisiones de plataforma.',
+            contact_h='Consulte sus fechas', contact_p='La reserva en línea llegará muy pronto. Mientras tanto, escríbanos o llámenos: le respondemos rápidamente y reservamos directamente con usted, un 15 % más barato que en las plataformas.',
             mail='Escríbanos', tel='+33 6 15 53 51 99', more='Ideas de estancia', home='Inicio', see_apt='Descubrir el apartamento',
             foot='Alojamiento para grupos y familias cerca de Lourdes', hosts='Sus anfitriones: Frédéric, Florent y Vincent', addr="8 route d'Argelès, 65100 Aspin-en-Lavedan, Francia"),
  'it': dict(back="L'appartamento", photos='Foto', map='Vedi sulla mappa', news='Notizie', book='Prenota', lang='Lingua',
             guests='ospiti', rooms='camere', baths='bagni', area='di superficie',
             cta='Chiedi la disponibilità', faq='Domande frequenti', gallery="L'appartamento in immagini",
-            contact_h='Chiedeteci le vostre date', contact_p='La prenotazione online arriverà a breve. Nel frattempo, scriveteci o chiamateci: rispondiamo rapidamente e prenotiamo direttamente con voi, senza commissioni.',
+            contact_h='Chiedeteci le vostre date', contact_p='La prenotazione online arriverà a breve. Nel frattempo, scriveteci o chiamateci: rispondiamo rapidamente e prenotiamo direttamente con voi, il 15% in meno rispetto alle piattaforme.',
             mail='Scriveteci', tel='+33 6 15 53 51 99', more='Idee di soggiorno', home='Home', see_apt="Scopri l'appartamento",
             foot='Alloggio per gruppi e famiglie vicino a Lourdes', hosts='I vostri host: Frédéric, Florent e Vincent', addr="8 route d'Argelès, 65100 Aspin-en-Lavedan, Francia"),
 }
@@ -62,7 +71,7 @@ THEMES = {
    why=[('Tout le groupe ensemble', "Trois chambres, chacune avec sa salle de bain et ses WC : chacun garde son intimité, mais le groupe vit sous le même toit."),
         ('Des temps de partage', "Une grande table pour 10, une cuisine ouverte et un salon cosy pour les repas, les temps de prière ou les veillées après les célébrations."),
         ('Au calme, près du Sanctuaire', "Un village paisible au pied des Pyrénées, à environ 10 minutes en voiture de la Grotte, loin de l'agitation du centre-ville."),
-        ('Pratique pour un groupe', "Parking gratuit pour plusieurs voitures, arrêt du bus Lio 965 à 100 m, arrivée autonome par digicode à partir de 17 h.")],
+        ('Pratique pour un groupe', "Parking gratuit pour plusieurs voitures, arrêt du bus Lio 965 à 100 m, arrivée autonome par digicode à partir de 16 h.")],
    info_h='Vivre le Sanctuaire au rythme du groupe',
    info=["D'avril à fin octobre, la procession mariale aux flambeaux a lieu chaque soir à 21 h. En 2026, elle s'est tenue du 5 avril au 1er novembre. En hiver, la Grotte de Massabielle est ouverte de 7 h à 22 h.",
          "Pour organiser des célébrations ou des activités en groupe, le Sanctuaire met à disposition des organisateurs de pèlerinages un portail dédié, le portail OPAL. Les horaires changent selon les saisons : consultez le programme du Sanctuaire avant votre venue.",
@@ -81,7 +90,7 @@ THEMES = {
    why=[('The whole group together', 'Three bedrooms, each with its own bathroom and WC: everyone keeps their privacy while the group lives under one roof.'),
         ('Time to share', 'A table for 10, an open kitchen and a cosy lounge for meals, prayer or evening gatherings after the celebrations.'),
         ('Peaceful, close to the Sanctuary', 'A quiet village at the foot of the Pyrenees, about 10 minutes by car from the Grotto, away from the bustle of the town centre.'),
-        ('Practical for groups', 'Free parking for several cars, Lio 965 bus stop 100 m away, self check-in with a door code from 5 pm.')],
+        ('Practical for groups', 'Free parking for several cars, Lio 965 bus stop 100 m away, self check-in with a door code from 4 pm.')],
    info_h='Experience the Sanctuary at your group\'s pace',
    info=['From April to the end of October, the Marian torchlight procession takes place every evening at 9 pm. In 2026 it ran from 5 April to 1 November. In winter, the Grotto of Massabielle is open from 7 am to 10 pm.',
          'To arrange celebrations or activities for a group, the Sanctuary provides pilgrimage organisers with a dedicated portal called OPAL. Times vary with the seasons: check the Sanctuary\'s programme before you come.',
@@ -100,7 +109,7 @@ THEMES = {
    why=[('Todo el grupo junto', 'Tres dormitorios, cada uno con su baño y aseo: cada uno conserva su intimidad y el grupo vive bajo el mismo techo.'),
         ('Momentos para compartir', 'Una mesa para 10, una cocina abierta y un salón acogedor para las comidas, la oración o las veladas después de las celebraciones.'),
         ('Tranquilo y cerca del Santuario', 'Un pueblo tranquilo al pie de los Pirineos, a unos 10 minutos en coche de la Gruta, lejos del bullicio del centro.'),
-        ('Práctico para grupos', 'Aparcamiento gratuito para varios coches, parada del autobús Lio 965 a 100 m, llegada autónoma con código a partir de las 17 h.')],
+        ('Práctico para grupos', 'Aparcamiento gratuito para varios coches, parada del autobús Lio 965 a 100 m, llegada autónoma con código a partir de las 16 h.')],
    info_h='Vivir el Santuario al ritmo del grupo',
    info=['De abril a finales de octubre, la procesión mariana de las antorchas se celebra cada noche a las 21 h. En 2026 tuvo lugar del 5 de abril al 1 de noviembre. En invierno, la Gruta de Massabielle abre de 7 h a 22 h.',
          'Para organizar celebraciones o actividades en grupo, el Santuario ofrece a los organizadores de peregrinaciones un portal específico, el portal OPAL. Los horarios cambian según la temporada: consulte el programa del Santuario antes de venir.',
@@ -119,7 +128,7 @@ THEMES = {
    why=[('Tutto il gruppo insieme', 'Tre camere, ognuna con il proprio bagno e WC: ognuno mantiene la propria privacy e il gruppo vive sotto lo stesso tetto.'),
         ('Momenti di condivisione', 'Un tavolo per 10, una cucina a vista e un salotto accogliente per i pasti, la preghiera o le veglie dopo le celebrazioni.'),
         ('Tranquillo, vicino al Santuario', 'Un paese tranquillo ai piedi dei Pirenei, a circa 10 minuti in auto dalla Grotta, lontano dalla confusione del centro.'),
-        ('Pratico per i gruppi', "Parcheggio gratuito per più auto, fermata dell'autobus Lio 965 a 100 m, arrivo autonomo con codice dalle 17.")],
+        ('Pratico per i gruppi', "Parcheggio gratuito per più auto, fermata dell'autobus Lio 965 a 100 m, arrivo autonomo con codice dalle 16.")],
    info_h='Vivere il Santuario al ritmo del gruppo',
    info=["Da aprile a fine ottobre la processione mariana aux flambeaux si svolge ogni sera alle 21. Nel 2026 si è tenuta dal 5 aprile al 1° novembre. In inverno la Grotta di Massabielle è aperta dalle 7 alle 22.",
          "Per organizzare celebrazioni o attività di gruppo, il Santuario mette a disposizione degli organizzatori di pellegrinaggi un portale dedicato, il portale OPAL. Gli orari cambiano con le stagioni: consultate il programma del Santuario prima di partire.",
@@ -141,7 +150,7 @@ THEMES = {
    why=[('Plusieurs stations à portée', "Hautacam à environ 30 minutes, Luz Ardiden et Cauterets à environ 40 minutes, le Grand Tourmalet à environ 1 h de route."),
         ('Toute la famille réunie', "Trois chambres avec chacune leur salle de bain : parents, enfants et grands-parents ont chacun leur espace."),
         ('Des soirées au chaud', "Grand salon cosy, cuisine ouverte et table pour 10 pour se retrouver après les pistes. L'appartement est climatisé."),
-        ('Pratique au quotidien', "Parking gratuit pour plusieurs voitures et arrivée autonome par digicode à partir de 17 h, même après une journée de route.")],
+        ('Pratique au quotidien', "Parking gratuit pour plusieurs voitures et arrivée autonome par digicode à partir de 16 h, même après une journée de route.")],
    info_h='Les stations près de l\'appartement',
    info=["Hautacam, la plus proche, est une station familiale perchée à 1 500 m au-dessus d'Argelès-Gazost. On y trouve une vingtaine de pistes, du ski de fond, des raquettes et sa célèbre Mountain Luge, une luge sur rails accessible dès 3 ans.",
          "Luz Ardiden offre environ 60 km de pistes jusqu'à 2 500 m d'altitude. Cauterets et le Grand Tourmalet (La Mongie, Barèges) complètent le choix pour les skieurs confirmés.",
@@ -149,7 +158,7 @@ THEMES = {
    faq=[('Quelle est la station la plus proche ?', "Hautacam, à environ 30 minutes de route. C'est une station familiale, idéale pour les débutants et les enfants."),
         ('Combien de personnes peut-on loger ?', "Jusqu'à 10 personnes, dans 3 chambres qui ont chacune leur salle de bain avec WC."),
         ('Y a-t-il un parking ?', "Oui, un parking gratuit sur place pour plusieurs voitures."),
-        ('Peut-on arriver tard ?', "Oui, l'arrivée est autonome par digicode et serrure connectée, à partir de 17 h.")]),
+        ('Peut-on arriver tard ?', "Oui, l'arrivée est autonome par digicode et serrure connectée, à partir de 16 h.")]),
   'en': dict(
    menu='Family ski holiday',
    title='Family ski holiday in the Pyrenees – apartment for 10 near Lourdes',
@@ -160,7 +169,7 @@ THEMES = {
    why=[('Several resorts within reach', 'Hautacam about 30 minutes away, Luz Ardiden and Cauterets about 40 minutes, Grand Tourmalet about 1 hour by road.'),
         ('The whole family together', 'Three bedrooms, each with its own bathroom: parents, children and grandparents all have their own space.'),
         ('Cosy evenings', 'A large cosy lounge, open kitchen and table for 10 to get together after a day on the slopes. The apartment is air-conditioned.'),
-        ('Practical every day', 'Free parking for several cars and self check-in with a door code from 5 pm, even after a long drive.')],
+        ('Practical every day', 'Free parking for several cars and self check-in with a door code from 4 pm, even after a long drive.')],
    info_h='The ski resorts near the apartment',
    info=['Hautacam, the closest, is a family resort at 1,500 m above Argelès-Gazost, with around twenty runs, cross-country skiing, snowshoeing and its famous Mountain Luge, a rail toboggan suitable from age 3.',
          'Luz Ardiden offers about 60 km of runs up to 2,500 m. Cauterets and the Grand Tourmalet (La Mongie, Barèges) round out the choice for experienced skiers.',
@@ -168,7 +177,7 @@ THEMES = {
    faq=[('Which resort is closest?', 'Hautacam, about 30 minutes by road. It is a family resort, ideal for beginners and children.'),
         ('How many people can stay?', 'Up to 10 people, in 3 bedrooms each with its own bathroom and WC.'),
         ('Is there parking?', 'Yes, free on-site parking for several cars.'),
-        ('Can we arrive late?', 'Yes, check-in is self-service with a door code and smart lock, from 5 pm.')]),
+        ('Can we arrive late?', 'Yes, check-in is self-service with a door code and smart lock, from 4 pm.')]),
   'es': dict(
    menu='Esquí en familia',
    title='Vacaciones de esquí en familia en los Pirineos – apartamento para 10 cerca de Lourdes',
@@ -179,7 +188,7 @@ THEMES = {
    why=[('Varias estaciones cerca', 'Hautacam a unos 30 minutos, Luz Ardiden y Cauterets a unos 40 minutos, el Grand Tourmalet a 1 h en coche aproximadamente.'),
         ('Toda la familia junta', 'Tres dormitorios, cada uno con su baño: padres, niños y abuelos tienen su propio espacio.'),
         ('Veladas acogedoras', 'Un gran salón, cocina abierta y mesa para 10 para reunirse después de las pistas. El apartamento tiene aire acondicionado.'),
-        ('Práctico cada día', 'Aparcamiento gratuito para varios coches y llegada autónoma con código a partir de las 17 h, incluso después de un largo viaje.')],
+        ('Práctico cada día', 'Aparcamiento gratuito para varios coches y llegada autónoma con código a partir de las 16 h, incluso después de un largo viaje.')],
    info_h='Las estaciones cerca del apartamento',
    info=['Hautacam, la más cercana, es una estación familiar a 1.500 m sobre Argelès-Gazost, con una veintena de pistas, esquí de fondo, raquetas y su famosa Mountain Luge, un trineo sobre raíles accesible desde los 3 años.',
          'Luz Ardiden ofrece unos 60 km de pistas hasta 2.500 m de altitud. Cauterets y el Grand Tourmalet (La Mongie, Barèges) completan la oferta para esquiadores con experiencia.',
@@ -187,7 +196,7 @@ THEMES = {
    faq=[('¿Cuál es la estación más cercana?', 'Hautacam, a unos 30 minutos en coche. Es una estación familiar, ideal para principiantes y niños.'),
         ('¿Cuántas personas pueden alojarse?', 'Hasta 10 personas, en 3 dormitorios con baño y aseo propios.'),
         ('¿Hay aparcamiento?', 'Sí, aparcamiento gratuito para varios coches.'),
-        ('¿Se puede llegar tarde?', 'Sí, la llegada es autónoma con código y cerradura inteligente, a partir de las 17 h.')]),
+        ('¿Se puede llegar tarde?', 'Sí, la llegada es autónoma con código y cerradura inteligente, a partir de las 16 h.')]),
   'it': dict(
    menu='Sci in famiglia',
    title='Vacanza sulla neve in famiglia nei Pirenei – appartamento per 10 vicino a Lourdes',
@@ -198,7 +207,7 @@ THEMES = {
    why=[('Diverse stazioni vicine', "Hautacam a circa 30 minuti, Luz Ardiden e Cauterets a circa 40 minuti, il Grand Tourmalet a circa 1 ora d'auto."),
         ('Tutta la famiglia insieme', 'Tre camere, ognuna con il proprio bagno: genitori, bambini e nonni hanno ciascuno il proprio spazio.'),
         ('Serate al caldo', "Un grande salotto accogliente, cucina a vista e tavolo per 10 per ritrovarsi dopo le piste. L'appartamento è climatizzato."),
-        ('Pratico ogni giorno', 'Parcheggio gratuito per più auto e arrivo autonomo con codice dalle 17, anche dopo un lungo viaggio.')],
+        ('Pratico ogni giorno', 'Parcheggio gratuito per più auto e arrivo autonomo con codice dalle 16, anche dopo un lungo viaggio.')],
    info_h="Le stazioni vicino all'appartamento",
    info=["Hautacam, la più vicina, è una stazione per famiglie a 1.500 m sopra Argelès-Gazost, con una ventina di piste, sci di fondo, ciaspole e la famosa Mountain Luge, uno slittino su rotaia adatto dai 3 anni.",
          "Luz Ardiden offre circa 60 km di piste fino a 2.500 m di quota. Cauterets e il Grand Tourmalet (La Mongie, Barèges) completano la scelta per gli sciatori esperti.",
@@ -206,7 +215,7 @@ THEMES = {
    faq=[('Qual è la stazione più vicina?', "Hautacam, a circa 30 minuti d'auto. È una stazione per famiglie, ideale per principianti e bambini."),
         ('Quante persone può ospitare?', 'Fino a 10 persone, in 3 camere ognuna con bagno e WC privati.'),
         ("C'è un parcheggio?", 'Sì, parcheggio gratuito per più auto.'),
-        ('Si può arrivare tardi?', "Sì, l'arrivo è autonomo con codice e serratura smart, dalle 17.")]),
+        ('Si può arrivare tardi?', "Sì, l'arrivo è autonomo con codice e serratura smart, dalle 16.")]),
  },
  'grp': {
   'photo': '0392', 'gallery': ['0390', '0397', '0373', '0401'],
@@ -220,7 +229,7 @@ THEMES = {
    why=[('De la place pour tous', "120 m², trois chambres avec chacune leur salle de bain et WC, une grande pièce à vivre lumineuse."),
         ('Une grande table pour 10', "Cuisine ouverte équipée, coin repas et salon cosy : les repas et les soirées se partagent vraiment."),
         ('Au cœur des activités', "Randonnée, VTT, voie verte des Gaves, grands cols cyclistes, Gavarnie, Pont d'Espagne et Pic du Midi à portée de voiture."),
-        ('Simple à organiser', "Parking gratuit pour plusieurs voitures, animaux acceptés, arrivée autonome à partir de 17 h, réservation directe sans frais de plateforme.")],
+        ('Simple à organiser', "Parking gratuit pour plusieurs voitures, animaux acceptés, arrivée autonome à partir de 16 h, réservation directe sans frais de plateforme.")],
    info_h='Que faire en groupe autour de l\'appartement',
    info=["Juste en bas, la voie verte des Gaves suit une ancienne voie ferrée entre Lourdes et la vallée d'Argelès-Gazost : idéale pour des balades à vélo ou à pied en famille, à l'écart des voitures.",
          "Pour les plus sportifs, les grands cols des Pyrénées sont proches, et les sentiers de randonnée partent dans toutes les directions. Le Cirque de Gavarnie, classé au patrimoine mondial, et le Pic du Midi sont à environ 1 h de route.",
@@ -239,7 +248,7 @@ THEMES = {
    why=[('Room for everyone', '120 m², three bedrooms each with its own bathroom and WC, and a large, bright living area.'),
         ('A big table for 10', 'Equipped open kitchen, dining area and cosy lounge: meals and evenings are truly shared.'),
         ('At the heart of the action', 'Hiking, mountain biking, the Voie Verte des Gaves greenway, famous cycling passes, Gavarnie, Pont d\'Espagne and the Pic du Midi within driving distance.'),
-        ('Easy to organise', 'Free parking for several cars, pets welcome, self check-in from 5 pm, direct booking with no platform fees.')],
+        ('Easy to organise', 'Free parking for several cars, pets welcome, self check-in from 4 pm, direct booking with no platform fees.')],
    info_h='Things to do as a group nearby',
    info=['Just below, the Voie Verte des Gaves greenway follows an old railway line between Lourdes and the Argelès-Gazost valley: perfect for family bike rides or walks, away from traffic.',
          'For the sporty, the great Pyrenean passes are close by and hiking trails head off in every direction. The Cirque de Gavarnie, a UNESCO World Heritage site, and the Pic du Midi are about an hour\'s drive away.',
@@ -258,7 +267,7 @@ THEMES = {
    why=[('Espacio para todos', '120 m², tres dormitorios con baño y aseo propios y una gran sala de estar luminosa.'),
         ('Una gran mesa para 10', 'Cocina abierta equipada, comedor y salón acogedor: las comidas y las veladas se comparten de verdad.'),
         ('En el centro de las actividades', 'Senderismo, BTT, vía verde de los Gaves, grandes puertos ciclistas, Gavarnie, el Pont d\'Espagne y el Pic du Midi a poca distancia en coche.'),
-        ('Fácil de organizar', 'Aparcamiento gratuito para varios coches, se admiten mascotas, llegada autónoma a partir de las 17 h, reserva directa sin comisiones.')],
+        ('Fácil de organizar', 'Aparcamiento gratuito para varios coches, se admiten mascotas, llegada autónoma a partir de las 16 h, reserva directa sin comisiones.')],
    info_h='Qué hacer en grupo cerca del apartamento',
    info=['Justo abajo, la vía verde de los Gaves sigue una antigua vía de tren entre Lourdes y el valle de Argelès-Gazost: ideal para paseos en bicicleta o a pie en familia, lejos del tráfico.',
          'Para los más deportistas, los grandes puertos de los Pirineos están cerca y los senderos salen en todas direcciones. El Circo de Gavarnie, Patrimonio Mundial de la UNESCO, y el Pic du Midi están a aproximadamente 1 h en coche.',
@@ -277,7 +286,7 @@ THEMES = {
    why=[('Spazio per tutti', '120 m², tre camere ognuna con bagno e WC privati e una grande zona giorno luminosa.'),
         ('Un grande tavolo per 10', 'Cucina a vista attrezzata, zona pranzo e salotto accogliente: pasti e serate si condividono davvero.'),
         ('Nel cuore delle attività', "Escursioni, mountain bike, via verde dei Gaves, grandi passi ciclistici, Gavarnie, Pont d'Espagne e Pic du Midi a breve distanza in auto."),
-        ('Facile da organizzare', 'Parcheggio gratuito per più auto, animali ammessi, arrivo autonomo dalle 17, prenotazione diretta senza commissioni.')],
+        ('Facile da organizzare', 'Parcheggio gratuito per più auto, animali ammessi, arrivo autonomo dalle 16, prenotazione diretta senza commissioni.')],
    info_h="Cosa fare in gruppo nei dintorni",
    info=["Proprio sotto, la via verde dei Gaves segue una vecchia ferrovia tra Lourdes e la valle di Argelès-Gazost: ideale per passeggiate in bici o a piedi in famiglia, lontano dal traffico.",
          "Per i più sportivi, i grandi passi dei Pirenei sono vicini e i sentieri partono in tutte le direzioni. Il Circo di Gavarnie, patrimonio mondiale UNESCO, e il Pic du Midi sono a circa 1 ora d'auto.",
@@ -313,14 +322,23 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--green);outline-offset
 .nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:10px max(5vw,16px)}
 .logo{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:24px;color:var(--green);text-decoration:none;margin-right:auto}
-.nav nav{display:flex;flex-wrap:wrap;gap:4px 18px}
-.nav nav a{color:var(--soft);text-decoration:none;font-weight:500;padding:8px 0}
+.nav nav.inline{display:flex;flex-wrap:wrap;gap:4px 18px}
+.nav nav.inline a{color:var(--soft);text-decoration:none;font-weight:500;padding:8px 0}
+.menu{position:relative;display:none}
+.menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;height:40px;padding:0 16px;border:1px solid var(--line);border-radius:999px;color:var(--green);font-weight:600;background:var(--bg)}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary svg{width:18px;height:18px}
+.menu[open] summary{background:var(--green);color:var(--btnink)}
+.menu nav{position:absolute;right:0;top:48px;min-width:250px;background:var(--bg);border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 30px rgba(40,35,25,.18);padding:8px;display:flex;flex-direction:column;z-index:10}
+.menu nav a{display:block;padding:11px 14px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:500}
+.menu nav a:hover{background:var(--panel)}
+@media(max-width:1199px){.nav nav.inline{display:none}.menu{display:block}}
 .nav .btn{min-height:42px;padding:0 18px}
 .lang-sel{height:40px;padding:0 28px 0 12px;border:1px solid var(--line);border-radius:999px;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%234d6a43'/%3E%3C/svg%3E") no-repeat right 11px center;color:var(--green);font:600 16px Jost,"Noto Sans Devanagari",system-ui,sans-serif;-webkit-appearance:none;appearance:none;flex:none}
 footer .langs{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px}
 footer .langs a{font-size:14px}
 footer .langs a[aria-current]{color:#fff;text-decoration:none;font-weight:600}
-@media(max-width:600px){.nav nav{display:none}.logo{font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1 1 auto}.nav .btn{min-height:40px;padding:0 16px;flex:none}.nav .wrap{flex-wrap:nowrap;gap:10px}}
+@media(max-width:600px){.menu summary span{display:none}.menu summary{padding:0 12px}.logo{font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1 1 auto}.nav .btn{min-height:40px;padding:0 16px;flex:none}.nav .wrap{flex-wrap:nowrap;gap:10px}}
 .hero{background:linear-gradient(var(--sky),var(--bg) 92%);padding-bottom:0}
 .crumb{font-size:14px;color:var(--soft);margin-bottom:14px}
 .crumb a{color:var(--soft)}
@@ -372,6 +390,8 @@ def page(theme, lang):
     alts = '\n'.join(f'<link rel="alternate" hreflang="{l}" href="{DOMAIN}/{SLUGS[theme][l]}">' for l in LANGS)
     alts += f'\n<link rel="alternate" hreflang="x-default" href="{DOMAIN}/{SLUGS[theme]["fr"]}">'
     langs = ''.join(f'<a href="{SLUGS[theme][l]}" hreflang="{l}" lang="{l}"' + (' aria-current="page"' if l == lang else '') + f'>{NAMES[l]}</a>' for l in LANGS)
+    m = MENU[lang]
+    navlinks = ''.join(f'<a href="{href}">{E(lbl)}</a>' for href, lbl in [(f'{home}#appartement', u['back']), (f'{home}#photos', u['photos']), (f'{home}#activites', m[1]), (f'{home}#carte', u['map']), (f'{home}#sejours', m[2]), (f'{home}#actualites', u['news']), (f'{home}#infos', m[3]), ('#contact', u['book'])])
     opts = ''.join(f'<option value="{SLUGS[theme][l]}"' + (' selected' if l == lang else '') + f'>{NAMES[l]}</option>' for l in LANGS)
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in c['faq']]}
@@ -410,12 +430,8 @@ def page(theme, lang):
 <body>
 <header class="nav"><div class="wrap">
   <a class="logo" href="{home}">Appartement Spacieux · Lourdes</a>
-  <nav aria-label="Sections">
-    <a href="{home}#appartement">{E(u['back'])}</a>
-    <a href="{home}#photos">{E(u['photos'])}</a>
-    <a href="{home}#carte">{E(u['map'])}</a>
-    <a href="{home}#actualites">{E(u['news'])}</a>
-  </nav>
+  <nav class="inline" aria-label="Sections">{navlinks}</nav>
+  <details class="menu" id="menu"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>{E(MENU[lang][0])}</span></summary><nav aria-label="Sections">{navlinks}</nav></details>
   <select class="lang-sel" id="langSel" aria-label="{E(u['lang'])}" onchange="location.href=this.value">{opts}</select>
   <a class="btn" href="#contact">{E(u['book'])}</a>
 </div></header>
@@ -461,6 +477,7 @@ def page(theme, lang):
   <div>{E(u['more'])}<ul>{others}<li><a href="{home}">{E(u['home'])}</a></li></ul></div>
   <div><a href="mailto:{MAIL}">{MAIL}</a><br><a href="tel:{TEL}">{E(u['tel'])}</a></div>
 </div></footer>
+<script>{{const m=document.getElementById('menu');m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{{m.open=false}}));document.addEventListener('click',e=>{{if(m.open&&!m.contains(e.target))m.open=false}})}}</script>
 </body>
 </html>
 """

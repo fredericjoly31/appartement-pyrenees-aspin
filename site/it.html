@@ -24,8 +24,8 @@
   "url": "https://appartement-pyrenees-aspin.netlify.app/it.html",
   "address": {"@type": "PostalAddress", "streetAddress": "8 route d'Argelès", "addressLocality": "Aspin-en-Lavedan", "postalCode": "65100", "addressRegion": "Hautes-Pyrénées", "addressCountry": "FR"},
   "geo": {"@type": "GeoCoordinates", "latitude": 43.0761, "longitude": -0.0458},
-  "checkinTime": "17:00",
-  "checkoutTime": "10:00",
+  "checkinTime": "16:00",
+  "checkoutTime": "11:00",
   "petsAllowed": true,
   "containsPlace": {
     "@type": "Accommodation",
@@ -54,7 +54,7 @@
     {"@type": "Question", "name": "È una casa vacanze o un appartamento?", "acceptedAnswer": {"@type": "Answer", "text": "Un appartamento intero di 120 m², affittato come una casa vacanze: grande cucina attrezzata, salotto, zona pranzo per 10, balcone con vista e arrivo autonomo."}},
     {"@type": "Question", "name": "C'è un parcheggio per più auto?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, il parcheggio è gratuito e accoglie più auto, comodo per i gruppi."}},
     {"@type": "Question", "name": "Gli animali sono ammessi?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, gli animali sono ammessi."}},
-    {"@type": "Question", "name": "Come prenotare direttamente?", "acceptedAnswer": {"@type": "Answer", "text": "Scriveteci a frederic.joly@ethikk-immo.fr o chiamate il +33 6 15 53 51 99: vi indichiamo la disponibilità e prenotiamo direttamente con voi, senza commissioni. La prenotazione online sarà presto disponibile."}}
+    {"@type": "Question", "name": "Come prenotare direttamente?", "acceptedAnswer": {"@type": "Answer", "text": "Scriveteci a frederic.joly@ethikk-immo.fr o chiamate il +33 6 15 53 51 99: vi indichiamo la disponibilità e prenotiamo direttamente con voi, il 15% in meno rispetto alle piattaforme. La prenotazione online sarà presto disponibile."}}
   ]
 }
 </script>
@@ -103,9 +103,18 @@ img,svg{max-width:100%}
 .nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:10px max(5vw,16px)}
 .logo{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:24px;color:var(--green);text-decoration:none;margin-right:auto}
-.nav nav{display:flex;flex-wrap:wrap;gap:4px 18px}
-.nav nav a{color:var(--soft);text-decoration:none;font-weight:500;padding:8px 0}
-.nav nav a:hover{color:var(--ink)}
+.nav nav.inline{display:flex;flex-wrap:wrap;gap:4px 18px}
+.menu{position:relative;display:none}
+.menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;height:40px;padding:0 16px;border:1px solid var(--line);border-radius:999px;color:var(--green);font-weight:600;background:var(--bg)}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary svg{width:18px;height:18px}
+.menu[open] summary{background:var(--green);color:var(--btnink)}
+.menu nav{position:absolute;right:0;top:48px;min-width:250px;background:var(--bg);border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 30px rgba(40,35,25,.18);padding:8px;display:flex;flex-direction:column;z-index:10}
+.menu nav a{display:block;padding:11px 14px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:500}
+.menu nav a:hover{background:var(--panel)}
+@media(max-width:1199px){.nav nav.inline{display:none}.menu{display:block}}
+.nav nav.inline a{color:var(--soft);text-decoration:none;font-weight:500;padding:8px 0}
+.nav nav.inline a:hover{color:var(--ink)}
 .nav .btn{min-height:42px;padding:0 18px}
 .langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px}
 .langs a{display:grid;place-items:center;min-width:34px;height:32px;border-radius:999px;font-size:13px;font-weight:600;color:var(--soft);text-decoration:none}
@@ -115,25 +124,39 @@ img,svg{max-width:100%}
 footer .langs{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px;border:0;padding:0}
 footer .langs a{display:inline;min-width:0;height:auto;font-size:14px;color:#e9dcc6}
 footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;font-weight:600}
-@media(max-width:600px){.nav nav{display:none}.logo{font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1 1 auto}.nav .btn{min-height:40px;padding:0 16px;flex:none}.nav .wrap{flex-wrap:nowrap;gap:12px}}
+@media(max-width:600px){.menu summary span{display:none}.menu summary{padding:0 12px}.logo{font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1 1 auto}.nav .btn{min-height:40px;padding:0 16px;flex:none}.nav .wrap{flex-wrap:nowrap;gap:12px}}
 </style>
 <header class="nav"><div class="wrap">
   <a class="logo" href="#haut">Appartement Spacieux · Lourdes</a>
-  <nav aria-label="Sections">
+  <nav class="inline" aria-label="Sections">
     <a href="#appartement">L'appartamento</a>
-    <a href="#photos">Photos</a>
+    <a href="#photos">Foto</a>
+    <a href="#activites">Attività</a>
     <a href="#alentours">Dintorni</a>
     <a href="#carte">Vedi sulla mappa</a>
+    <a href="#sejours">Idee di soggiorno</a>
     <a href="#actualites">Notizie</a>
     <a href="#infos">Info pratiche</a>
     <a href="#questions">Domande</a>
   </nav>
+  <details class="menu" id="menu"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>Menu</span></summary>
+  <nav aria-label="Sections">
+    <a href="#appartement">L'appartamento</a>
+    <a href="#photos">Foto</a>
+    <a href="#activites">Attività</a>
+    <a href="#alentours">Dintorni</a>
+    <a href="#carte">Vedi sulla mappa</a>
+    <a href="#sejours">Idee di soggiorno</a>
+    <a href="#actualites">Notizie</a>
+    <a href="#infos">Info pratiche</a>
+    <a href="#questions">Domande</a>
+  </nav></details>
   <select class="lang-sel" id="langSel" aria-label="Lingua"><option value="index.html">Français</option><option value="en.html">English</option><option value="es.html">Español</option><option value="it.html" selected>Italiano</option><option value="de.html">Deutsch</option><option value="ru.html">Русский</option><option value="hi.html">हिन्दी</option></select>
   <a class="btn book" href="#reserver">Prenota</a>
 </div></header>
 
 <style>
-.hero{background:linear-gradient(var(--sky),var(--bg) 92%);padding-bottom:0}
+.hero{background:linear-gradient(rgba(248,243,235,.66),rgba(248,243,235,.86) 55%,var(--bg) 96%),url(photos/fond-montagnes.jpg) center 35%/cover no-repeat;padding-bottom:0}
 .hero h1 em{font-style:italic;color:var(--green)}
 .hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end}
 .hero h1{font-size:clamp(44px,6.4vw,78px);line-height:1}
@@ -169,7 +192,7 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
         </ul>
         <div class="cta">
           <a class="btn book" href="#reserver">Verifica disponibilità</a>
-          <small>Prenotazione diretta, senza commissioni</small>
+          <small>Prenotate direttamente: il 15% in meno rispetto alle piattaforme</small>
         </div>
       </div>
     </div>
@@ -197,7 +220,7 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
     <p style="margin-top:18px">Un appartamento di 120 m² dall'arredamento boho e accogliente, pensato per famiglie e gruppi fino a 10 persone: famiglie numerose, amici, pellegrini diretti a Lourdes, escursionisti o sciatori. Tutto il comfort di una casa vacanze, a due passi dalla città. La grande cucina a vista, la zona pranzo e il salotto accogliente permettono vere serate insieme dopo una giornata in montagna.</p>
     <p>Ognuna delle tre camere ha il proprio bagno con WC: ognuno mantiene la propria privacy. L'appartamento è climatizzato e si apre su un balcone con vista sulla valle e sulle montagne.</p>
     <p>Prodotti per l'igiene e la pulizia ecologici. Parcheggio gratuito per più auto e sentieri per escursioni e mountain bike tutto intorno.</p>
-    <img class="arch" src="photos/0408.jpg" alt="Arredamento boho dell'appartamento per famiglie a Lourdes: credenza in legno ed erba della pampa" loading="lazy">
+    <img class="arch" src="photos/0401.jpg" alt="Vista sulle montagne dal balcone dell'appartamento vicino a Lourdes" loading="lazy">
   </div>
   <div class="box">
     <h3>Servizi</h3>
@@ -260,7 +283,32 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
 </div></section>
 
 <style>
-.map{background:var(--bg);padding-top:0}
+.outdoor{background:var(--panel)}
+.outdoor .intro{font-size:17px;color:var(--soft);max-width:46em;margin:18px 0 0}
+.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:26px}
+.act{background:var(--bg);border-radius:22px;padding:20px 22px}
+.act svg{width:38px;height:38px;color:var(--clay)}
+.act h3{font-size:25px;font-weight:600;color:var(--green);margin:8px 0 6px}
+.act p{margin:0;color:var(--soft);font-size:15.5px}
+</style>
+<section class="band outdoor" id="activites"><div class="wrap">
+  <h2>Attività all'aperto intorno all'appartamento</h2>
+  <p class="intro">Tra Lourdes e la valle di Argelès-Gazost, la montagna si vive tutto l'anno: a piedi, in bici, sull'acqua, in volo o sulle piste.</p>
+  <div class="acts">
+    <div class="act"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 27l9-14 5 7 4-5 8 12z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="7" r="3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Escursionismo</h3><p>Dalle passeggiate facili in famiglia alle grandi escursioni: Pic du Jer, Pont d'Espagne, Circo di Gavarnie e sentieri che partono dal paese.</p></div>
+    <div class="act"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="21" r="5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="21" r="5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 21l5-9h7l4 9M13 12l3 9M18 8h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Mountain bike</h3><p>Percorsi segnalati nella valle, come il facile anello di 12,7 km sulle creste di Hautacam (da maggio a ottobre), e la via verde dei Gaves per pedalare in famiglia.</p></div>
+    <div class="act"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 4v14a6 6 0 0 0 12 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 4l20 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 18c3-3 6-3 8 0-2 3-5 3-8 0zM22 18l-3-2v4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Pesca nel gave</h3><p>Il gave di Pau è rinomato per la pesca alla trota, con punti apprezzati vicino a Lourdes e Argelès-Gazost. È obbligatoria la licenza di pesca.</p></div>
+    <div class="act"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 13l6-7 5 5 4-4 9 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 20c3 2 5 2 8 0s5-2 8 0 5 2 8 0M3 26c3 2 5 2 8 0s5-2 8 0 5 2 8 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Lago di Lourdes</h3><p>Un lago glaciale a 3 km dal centro di Lourdes: giro del lago di circa 6 km, paddle, canoa, pesca, area giochi e picnic.</p></div>
+    <div class="act"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 18h26l-3 6H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 18l6-12M16 6l4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 28c3 1.5 5 1.5 8 0s5-1.5 8 0 5 1.5 8 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Rafting e acque bianche</h3><p>Discese del gave di Pau in rafting, mini-raft o canoa, da Lourdes o dalla valle di Argelès-Gazost, con istruttori.</p></div>
+    <div class="act"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27l22-8M9 9a3 3 0 1 0 0-.1M10 13l6 4 4 6M10 13l-2 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Sci e neve</h3><p>Hautacam a circa 30 minuti, Luz Ardiden e Cauterets a circa 40 minuti: sci alpino, sci di fondo, ciaspole e slittino su rotaia.</p></div>
+    <div class="act"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12C8 4 24 4 28 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 12l12 10 12-10M10 10l6 12 6-12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="25" r="2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Parapendio</h3><p>Voli in biposto con istruttore sopra la valle, in particolare da Hautacam e Argelès-Gazost, per vedere i Pirenei dall'alto.</p></div>
+    <div class="act"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="22" r="5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="22" r="5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 22l6-8h8l2 8M14 14l-2-4h-3M22 14l1-4h3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 8l8-5 6 4 6-3 8 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Ciclismo su strada</h3><p>I mitici passi del Tour de France sono vicinissimi: Hautacam, Soulor, Aubisque o Tourmalet.</p></div>
+  </div>
+  <p class="sample" style="margin-top:16px">Attività proposte da operatori e siti locali: verificate con loro date, prezzi, età e condizioni.</p>
+</div></section>
+
+<style>
+.map{background:var(--bg)}
 .mapw{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:28px 48px;align-items:center}
 .mtxt p{font-size:17px}
 .addr{background:var(--bg);border-radius:18px;padding:16px 20px;border:1px solid var(--line)}
@@ -338,7 +386,7 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
 <section class="band" id="infos"><div class="wrap">
   <h2 style="margin-bottom:20px">Info pratiche</h2>
   <div class="info">
-    <div class="box"><h3>Arrivo e partenza</h3><p>Arrivo <b>dalle 17</b>, partenza <b>entro le 10</b>. Arrivo autonomo con <b>codice</b> e <b>serratura smart</b>. Appartamento al <b>primo piano, senza ascensore</b>.</p></div>
+    <div class="box"><h3>Arrivo e partenza</h3><p>Arrivo <b>dalle 16</b>, partenza <b>entro le 11</b>. Arrivo autonomo con <b>codice</b> e <b>serratura smart</b>. Appartamento al <b>primo piano, senza ascensore</b>.</p></div>
     <div class="box"><h3>Come arrivare</h3><p>Fermata dell'<b>autobus Lio 965</b> a 100 m. Stazione di <b>Lourdes</b> a circa 10 min in taxi. Parcheggio gratuito per più auto.</p></div>
     <div class="box"><h3>Da sapere</h3><p><b>Animali ammessi.</b> Cauzione di <b>500 €</b> come preautorizzazione sulla carta, sbloccata 48 h dopo la partenza. Pulizia a metà soggiorno possibile per soggiorni di almeno una settimana: <b>90 €</b> con biancheria, <b>82 €</b> senza.</p></div>
   </div>
@@ -378,7 +426,7 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
     <details><summary>È una casa vacanze o un appartamento?</summary><p>Un appartamento intero di 120 m², affittato come una casa vacanze: grande cucina attrezzata, salotto, zona pranzo per 10, balcone con vista e arrivo autonomo.</p></details>
     <details><summary>C'è un parcheggio per più auto?</summary><p>Sì, il parcheggio è gratuito e accoglie più auto, comodo per i gruppi.</p></details>
     <details><summary>Gli animali sono ammessi?</summary><p>Sì, gli animali sono ammessi.</p></details>
-    <details><summary>Come prenotare direttamente?</summary><p>Scriveteci a frederic.joly@ethikk-immo.fr o chiamate il +33 6 15 53 51 99: vi indichiamo la disponibilità e prenotiamo direttamente con voi, senza commissioni. La prenotazione online sarà presto disponibile.</p></details>
+    <details><summary>Come prenotare direttamente?</summary><p>Scriveteci a frederic.joly@ethikk-immo.fr o chiamate il +33 6 15 53 51 99: vi indichiamo la disponibilità e prenotiamo direttamente con voi, il 15% in meno rispetto alle piattaforme. La prenotazione online sarà presto disponibile.</p></details>
   </div>
 </div></section>
 
@@ -396,7 +444,7 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
 <section class="band book-band" id="reserver"><div class="wrap">
   <div>
     <h2>Prenotate direttamente il vostro appartamento a Lourdes</h2>
-    <p>La prenotazione online arriverà a breve. Nel frattempo, scriveteci o chiamateci per verificare la disponibilità e prenotare direttamente, senza commissioni.</p>
+    <p>La prenotazione online arriverà a breve. Nel frattempo, scriveteci o chiamateci per verificare la disponibilità e prenotare direttamente: pagate il 15% in meno rispetto alle piattaforme di prenotazione.</p>
   </div>
   <div class="bookc"><a class="btn" href="mailto:frederic.joly@ethikk-immo.fr">Scriveteci</a><a class="btn" href="tel:+33615535199">+33 6 15 53 51 99</a></div>
 </div></section>
@@ -433,11 +481,15 @@ footer a{color:#e9dcc6}
     paw:'<circle cx="7" cy="10" r="2.2" fill="currentColor"/><circle cx="11" cy="6" r="2.2" fill="currentColor"/><circle cx="16" cy="6" r="2.2" fill="currentColor"/><circle cx="20" cy="10" r="2.2" fill="currentColor"/><path d="M13.5 12c-3 0-6 4-6 7 0 2 2 3 6 1.5 4 1.5 6 .5 6-1.5 0-3-3-7-6-7z" fill="currentColor"/>',
     snow:'<path d="M13 3v20M4.3 8l17.4 10M4.3 18L21.7 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
     dry:'<path d="M4 9a5 5 0 0 1 5-5h9v10H9a5 5 0 0 1-5-5zM13 14l-2 8h4l1-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+    dish:'<rect x="4" y="3" width="18" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 8h18" stroke="currentColor" stroke-width="2"/><path d="M9 13h8M9 17h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+    iron:'<path d="M3 19h17v-3a7 7 0 0 0-7-7H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 9V6h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M3 23h20" stroke="currentColor" stroke-width="2"/>',
+    bath:'<path d="M3 13h20v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 13V5a2 2 0 0 1 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+    view:'<path d="M2 21l7-11 4 6 3-4 8 9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="18" cy="6" r="2.5" fill="currentColor"/>',
     heat:'<path d="M8 4c-2 3 2 5 0 8M13 4c-2 3 2 5 0 8M18 4c-2 3 2 5 0 8M4 16h18v5H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>'
   };
   const eq = [
-    ['wifi','Wi-Fi'],['car','Parcheggio gratuito'],['cook','Grande cucina a vista'],['snow','Aria condizionata'],
-    ['bed','3 camere, 3 bagni'],['wash','Vasca da bagno'],['tv','Televisione'],['bike','Balcone con vista'],['paw','Animali ammessi'],['dry','Asciugacapelli']
+    ['wifi','Wi-Fi'],['car','Parcheggio gratuito'],['cook','Grande cucina a vista'],['dish','Lavastoviglie'],['wash','Lavatrice'],['iron','Ferro e asse da stiro'],['snow','Aria condizionata'],
+    ['bed','3 camere, 3 bagni'],['bath','Vasca da bagno'],['tv','Televisione'],['view','Balcone con vista'],['bike','Deposito bici e sci (in preparazione)'],['paw','Animali ammessi'],['dry','Asciugacapelli']
   ];
   document.getElementById('eq').innerHTML = eq.map(([i,t]) =>
     `<li><svg viewBox="0 0 26 26" aria-hidden="true">${ico[i]}</svg>${t}</li>`).join('');
@@ -488,6 +540,9 @@ footer a{color:#e9dcc6}
     f.title = mb.dataset.title; f.loading = 'lazy'; f.referrerPolicy = 'no-referrer-when-downgrade';
     mb.appendChild(f);
   }
+  const menu = document.getElementById('menu');
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.open = false; }));
+  document.addEventListener('click', e => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
   document.getElementById('langSel').addEventListener('change', e => { location.href = e.target.value; });
   const T = {
     fr: {read: "Lire l'article", src: 'Sources', empty: 'Les premiers articles arrivent bientôt.', loc: 'fr-FR'},
