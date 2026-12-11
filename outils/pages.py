@@ -338,7 +338,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--green);outline-offset
 footer .langs{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px}
 footer .langs a{font-size:14px}
 footer .langs a[aria-current]{color:#fff;text-decoration:none;font-weight:600}
-@media(max-width:600px){.menu summary span{display:none}.menu summary{padding:0 12px}.logo{font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1 1 auto}.nav .btn{min-height:40px;padding:0 16px;flex:none}.nav .wrap{flex-wrap:nowrap;gap:10px}}
+@media(max-width:600px){.menu summary span{display:none}.menu summary{padding:0 11px;width:42px;justify-content:center}.menu summary svg{width:20px;height:20px}.menu nav{position:fixed;left:12px;right:12px;top:62px;min-width:0;max-height:calc(100vh - 80px);overflow:auto}.logo{font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1 1 auto}.nav .btn{min-height:40px;padding:0 16px;flex:none}.nav .wrap{flex-wrap:nowrap;gap:10px}}
 .hero{background:linear-gradient(var(--sky),var(--bg) 92%);padding-bottom:0}
 .crumb{font-size:14px;color:var(--soft);margin-bottom:14px}
 .crumb a{color:var(--soft)}
