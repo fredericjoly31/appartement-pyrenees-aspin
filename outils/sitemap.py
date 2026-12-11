@@ -4,7 +4,7 @@ import sys, os, xml.dom.minidom
 OUT = sys.argv[1]
 D = 'https://appartement-pyrenees-aspin.netlify.app'
 here = os.path.dirname(os.path.abspath(__file__))
-ns = {}
+ns = {'__file__': os.path.join(here, 'pages.py')}
 src = open(os.path.join(here, 'pages.py'), encoding='utf-8').read()
 exec(src.split('CSS = """')[0].replace('OUT = sys.argv[1]', "OUT=''"), ns)
 
