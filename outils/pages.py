@@ -8,9 +8,10 @@ OUT = sys.argv[1]
 DOMAIN = 'https://appartement-pyrenees-aspin.netlify.app'
 MAIL = 'frederic.joly@ethikk-immo.fr'
 TEL = '+33615535199'
-HOME = {'fr': 'index.html', 'en': 'en.html', 'es': 'es.html', 'it': 'it.html'}
-LOCALE = {'fr': 'fr_FR', 'en': 'en_GB', 'es': 'es_ES', 'it': 'it_IT'}
-LANGS = ['fr', 'en', 'es', 'it']
+HOME = {'fr': 'index.html', 'en': 'en.html', 'es': 'es.html', 'it': 'it.html', 'de': 'de.html', 'ru': 'ru.html', 'hi': 'hi.html'}
+NAMES = {'fr': 'Français', 'en': 'English', 'es': 'Español', 'it': 'Italiano', 'de': 'Deutsch', 'ru': 'Русский', 'hi': 'हिन्दी'}
+LOCALE = {'fr': 'fr_FR', 'en': 'en_GB', 'es': 'es_ES', 'it': 'it_IT', 'de': 'de_DE', 'ru': 'ru_RU', 'hi': 'hi_IN'}
+LANGS = ['fr', 'en', 'es', 'it', 'de', 'ru', 'hi']
 
 SLUGS = {
   'pele': {'fr': 'pelerinage-lourdes-hebergement-groupe.html', 'en': 'en-lourdes-pilgrimage-group-accommodation.html',
@@ -288,11 +289,17 @@ THEMES = {
  },
 }
 
+import os as _os
+exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'pages_more.py'), encoding='utf-8').read())
+for _k in SLUGS:
+    SLUGS[_k].update(SLUGS_MORE[_k]); THEMES[_k].update(THEMES_MORE[_k])
+UI.update(UI_MORE)
+
 CSS = """:root{color-scheme:light;--bg:#f8f3eb;--ink:#2e2a23;--soft:#6c6558;--green:#4d6a43;--deep:#2f3f2b;--sky:#efe5d4;--btnink:#fbf7f0;--clay:#b06f45;--panel:#f0e7d8;--line:#e2d6c2}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.65 Jost,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond","Noto Serif Devanagari",Georgia,serif;font-weight:500;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
 h2{font-size:clamp(34px,4.4vw,50px)}
 h2::after{content:"";display:block;width:56px;height:2px;margin-top:14px;background:var(--clay);border-radius:2px}
 p{margin:0 0 1em}
@@ -309,10 +316,11 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--green);outline-offset
 .nav nav{display:flex;flex-wrap:wrap;gap:4px 18px}
 .nav nav a{color:var(--soft);text-decoration:none;font-weight:500;padding:8px 0}
 .nav .btn{min-height:42px;padding:0 18px}
-.langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px}
-.langs a{display:grid;place-items:center;min-width:34px;height:32px;border-radius:999px;font-size:13px;font-weight:600;color:var(--soft);text-decoration:none}
-.langs a[aria-current]{background:var(--green);color:var(--btnink)}
-@media(max-width:600px){.nav nav{display:none}.logo{font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1 1 auto}.nav .btn{min-height:40px;padding:0 16px;flex:none}.nav .wrap{flex-wrap:nowrap;gap:10px}.langs a{min-width:27px}}
+.lang-sel{height:40px;padding:0 28px 0 12px;border:1px solid var(--line);border-radius:999px;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%234d6a43'/%3E%3C/svg%3E") no-repeat right 11px center;color:var(--green);font:600 16px Jost,"Noto Sans Devanagari",system-ui,sans-serif;-webkit-appearance:none;appearance:none;flex:none}
+footer .langs{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px}
+footer .langs a{font-size:14px}
+footer .langs a[aria-current]{color:#fff;text-decoration:none;font-weight:600}
+@media(max-width:600px){.nav nav{display:none}.logo{font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1 1 auto}.nav .btn{min-height:40px;padding:0 16px;flex:none}.nav .wrap{flex-wrap:nowrap;gap:10px}}
 .hero{background:linear-gradient(var(--sky),var(--bg) 92%);padding-bottom:0}
 .crumb{font-size:14px;color:var(--soft);margin-bottom:14px}
 .crumb a{color:var(--soft)}
@@ -363,7 +371,8 @@ def page(theme, lang):
     slug = SLUGS[theme][lang]; url = f'{DOMAIN}/{slug}'
     alts = '\n'.join(f'<link rel="alternate" hreflang="{l}" href="{DOMAIN}/{SLUGS[theme][l]}">' for l in LANGS)
     alts += f'\n<link rel="alternate" hreflang="x-default" href="{DOMAIN}/{SLUGS[theme]["fr"]}">'
-    langs = ''.join(f'<a href="{SLUGS[theme][l]}" hreflang="{l}" lang="{l}"' + (' aria-current="page"' if l == lang else '') + f'>{l.upper()}</a>' for l in LANGS)
+    langs = ''.join(f'<a href="{SLUGS[theme][l]}" hreflang="{l}" lang="{l}"' + (' aria-current="page"' if l == lang else '') + f'>{NAMES[l]}</a>' for l in LANGS)
+    opts = ''.join(f'<option value="{SLUGS[theme][l]}"' + (' selected' if l == lang else '') + f'>{NAMES[l]}</option>' for l in LANGS)
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in c['faq']]}
     crumb_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -393,7 +402,7 @@ def page(theme, lang):
 <script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(crumb_ld, ensure_ascii=False)}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Serif+Devanagari:wght@500;600&display=swap">
 <style>
 {CSS}
 </style>
@@ -407,7 +416,7 @@ def page(theme, lang):
     <a href="{home}#carte">{E(u['map'])}</a>
     <a href="{home}#actualites">{E(u['news'])}</a>
   </nav>
-  <div class="langs" aria-label="{E(u['lang'])}">{langs}</div>
+  <select class="lang-sel" id="langSel" aria-label="{E(u['lang'])}" onchange="location.href=this.value">{opts}</select>
   <a class="btn" href="#contact">{E(u['book'])}</a>
 </div></header>
 
@@ -448,7 +457,7 @@ def page(theme, lang):
 </div></section>
 
 <footer class="band" style="padding-block:28px"><div class="wrap">
-  <div><b>Appartement Spacieux · Lourdes</b><br>{E(u['foot'])} · {E(u['addr'])}<br>{E(u['hosts'])}</div>
+  <div><b>Appartement Spacieux · Lourdes</b><br>{E(u['foot'])} · {E(u['addr'])}<br>{E(u['hosts'])}<div class="langs" aria-label="{E(u['lang'])}">{langs}</div></div>
   <div>{E(u['more'])}<ul>{others}<li><a href="{home}">{E(u['home'])}</a></li></ul></div>
   <div><a href="mailto:{MAIL}">{MAIL}</a><br><a href="tel:{TEL}">{E(u['tel'])}</a></div>
 </div></footer>

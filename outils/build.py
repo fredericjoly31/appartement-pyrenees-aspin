@@ -31,7 +31,7 @@ COMMON_KEYS = [
   ('h2_apt', 'Un hébergement grande capacité, pensé pour les groupes'),
   ('apt_p1', "Un appartement de 120 m² au décor bohème et chaleureux, pensé pour les familles et les groupes jusqu'à 10 personnes : famille élargie, amis, pèlerins en route vers Lourdes, randonneurs ou skieurs. Tout le confort d'un gîte, à deux pas de la ville. La grande cuisine ouverte, le coin repas et le salon cosy permettent de vraies soirées ensemble au retour des randonnées."),
   ('apt_p2', "Chacune des trois chambres a sa propre salle de bain avec WC : chacun garde son intimité. L'appartement est climatisé et s'ouvre sur un balcon avec vue sur la vallée et les montagnes."),
-  ('apt_p3', "Produits d'entretien et linge éco-responsables. Parking gratuit sur place pour plusieurs voitures, et sentiers de randonnée et de VTT tout autour."),
+  ('apt_p3', "Produits d'hygiène et de ménage écologiques. Parking gratuit sur place pour plusieurs voitures, et sentiers de randonnée et de VTT tout autour."),
   ('arch_alt', "Décoration bohème du séjour de l'appartement famille à Lourdes : buffet en bois et herbes de pampa"),
   ('h3_eq', '<h3>Équipements</h3>'),
   ('h2_photos', '<h2>En images</h2>'),
@@ -136,7 +136,7 @@ TR = {
   'h2_apt': 'Large-capacity accommodation, designed for groups',
   'apt_p1': 'A 120 m² apartment with warm bohemian décor, designed for families and groups of up to 10: extended families, friends, pilgrims on their way to Lourdes, hikers or skiers. All the comfort of a holiday home, just minutes from town. The large open kitchen, dining area and cosy lounge make for real evenings together after a day in the mountains.',
   'apt_p2': 'Each of the three bedrooms has its own bathroom with WC, so everyone keeps their privacy. The apartment is air-conditioned and opens onto a balcony overlooking the valley and the mountains.',
-  'apt_p3': 'Eco-friendly cleaning products and linen. Free on-site parking for several cars, with hiking and mountain-bike trails all around.',
+  'apt_p3': 'Eco-friendly toiletries and cleaning products. Free on-site parking for several cars, with hiking and mountain-bike trails all around.',
   'arch_alt': 'Bohemian décor in the family apartment near Lourdes: wooden sideboard and pampas grass',
   'h3_eq': '<h3>Amenities</h3>', 'h2_photos': '<h2>Gallery</h2>',
   'prev': 'aria-label="Previous photo"', 'next': 'aria-label="Next photo"', 'gallery': 'aria-label="Photo gallery"', 'zoomed': 'aria-label="Enlarged photo"', 'close': 'aria-label="Close"',
@@ -201,7 +201,7 @@ TR = {
   'h2_apt': 'Un alojamiento de gran capacidad, pensado para grupos',
   'apt_p1': 'Un apartamento de 120 m² con una decoración bohemia y acogedora, pensado para familias y grupos de hasta 10 personas: familia, amigos, peregrinos camino de Lourdes, senderistas o esquiadores. Todo el confort de una casa rural, a dos pasos de la ciudad. La gran cocina abierta, el comedor y el acogedor salón permiten disfrutar de verdaderas veladas juntos después de un día en la montaña.',
   'apt_p2': 'Cada uno de los tres dormitorios tiene su propio baño con aseo: todos conservan su intimidad. El apartamento tiene aire acondicionado y se abre a un balcón con vistas al valle y a las montañas.',
-  'apt_p3': 'Productos de limpieza y ropa de cama ecológicos. Aparcamiento gratuito para varios coches y senderos de senderismo y bicicleta de montaña por todas partes.',
+  'apt_p3': 'Productos de higiene y limpieza ecológicos. Aparcamiento gratuito para varios coches y senderos de senderismo y bicicleta de montaña por todas partes.',
   'arch_alt': 'Decoración bohemia del apartamento familiar en Lourdes: aparador de madera y hierba de las pampas',
   'h3_eq': '<h3>Equipamiento</h3>', 'h2_photos': '<h2>En imágenes</h2>',
   'prev': 'aria-label="Foto anterior"', 'next': 'aria-label="Foto siguiente"', 'gallery': 'aria-label="Galería de fotos"', 'zoomed': 'aria-label="Foto ampliada"', 'close': 'aria-label="Cerrar"',
@@ -266,7 +266,7 @@ TR = {
   'h2_apt': 'Un alloggio di grande capacità, pensato per i gruppi',
   'apt_p1': "Un appartamento di 120 m² dall'arredamento boho e accogliente, pensato per famiglie e gruppi fino a 10 persone: famiglie numerose, amici, pellegrini diretti a Lourdes, escursionisti o sciatori. Tutto il comfort di una casa vacanze, a due passi dalla città. La grande cucina a vista, la zona pranzo e il salotto accogliente permettono vere serate insieme dopo una giornata in montagna.",
   'apt_p2': "Ognuna delle tre camere ha il proprio bagno con WC: ognuno mantiene la propria privacy. L'appartamento è climatizzato e si apre su un balcone con vista sulla valle e sulle montagne.",
-  'apt_p3': 'Prodotti per la pulizia e biancheria ecologici. Parcheggio gratuito per più auto e sentieri per escursioni e mountain bike tutto intorno.',
+  'apt_p3': "Prodotti per l'igiene e la pulizia ecologici. Parcheggio gratuito per più auto e sentieri per escursioni e mountain bike tutto intorno.",
   'arch_alt': "Arredamento boho dell'appartamento per famiglie a Lourdes: credenza in legno ed erba della pampa",
   'h3_eq': '<h3>Servizi</h3>', 'h2_photos': '<h2>In immagini</h2>',
   'prev': 'aria-label="Foto precedente"', 'next': 'aria-label="Foto successiva"', 'gallery': 'aria-label="Galleria fotografica"', 'zoomed': 'aria-label="Foto ingrandita"', 'close': 'aria-label="Chiudi"',
@@ -312,7 +312,13 @@ TR = {
   's7d': "'Funivia da La Mongie, osservatorio a 2.877 m.'",
  },
 }
-LOCALE = {'en': 'en_GB', 'es': 'es_ES', 'it': 'it_IT'}
+LOCALE = {'en': 'en_GB', 'es': 'es_ES', 'it': 'it_IT', 'de': 'de_DE', 'ru': 'ru_RU', 'hi': 'hi_IN'}
+try:
+    import os as _os
+    exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'tr_more.py'), encoding='utf-8').read())
+    TR.update(TR_MORE)
+except FileNotFoundError:
+    pass
 
 # Les textes de la FAQ apparaissent aussi en JSON (données structurées) : on les remplace partout.
 errors = []
@@ -326,12 +332,12 @@ for lang, tr in TR.items():
         s = s.replace(src, tr[key])
     s = s.replace('<html lang="fr">', f'<html lang="{lang}">', 1)
     s = s.replace('content="fr_FR"', f'content="{LOCALE[lang]}"', 1)
-    s = s.replace('lang="fr" aria-current="page">FR', 'lang="fr">FR', 1)
-    s = s.replace(f'lang="{lang}">{lang.upper()}', f'lang="{lang}" aria-current="page">{lang.upper()}', 1)
+    s = s.replace('lang="fr" aria-current="page">', 'lang="fr">', 1)
+    s = s.replace(f'hreflang="{lang}" lang="{lang}">', f'hreflang="{lang}" lang="{lang}" aria-current="page">', 1)
     s = s.replace('<link rel="canonical" href="https://appartement-pyrenees-aspin.netlify.app/">', f'<link rel="canonical" href="https://appartement-pyrenees-aspin.netlify.app/{lang}.html">', 1)
     s = s.replace('<meta property="og:url" content="https://appartement-pyrenees-aspin.netlify.app/">', f'<meta property="og:url" content="https://appartement-pyrenees-aspin.netlify.app/{lang}.html">', 1)
     s = s.replace('"url": "https://appartement-pyrenees-aspin.netlify.app/"', f'"url": "https://appartement-pyrenees-aspin.netlify.app/{lang}.html"', 1)
-    s = s.replace('<option value="index.html" selected>FR', '<option value="index.html">FR', 1)
+    s = s.replace('<option value="index.html" selected>', '<option value="index.html">', 1)
     s = s.replace(f'<option value="{lang}.html">', f'<option value="{lang}.html" selected>', 1)
     open(f'{OUT}/{lang}.html', 'w', encoding='utf-8').write(s)
 if errors:

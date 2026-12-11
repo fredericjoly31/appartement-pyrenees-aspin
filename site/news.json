@@ -45,12 +45,57 @@
         ]
       },
       "sources": [
-        {"label": "Village de Noël – Tourisme Occitanie", "url": "https://www.tourisme-occitanie.com/fr/fiche/fete-et-manifestation/village-de-noel-lourdes_TFOFMAMIP065V52QYGA/"},
-        {"label": "Grande Parade de Noël – Tourisme Occitanie", "url": "https://www.tourisme-occitanie.com/fr/fiche/fete-et-manifestation/grande-parade-de-noel-lourdes_TFOFMAMIP065V52QZ7T/"},
-        {"label": "Noël au Sanctuaire – Tourisme Occitanie", "url": "https://www.tourisme-occitanie.com/fr/fiche/fete-et-manifestation/noel-au-sanctuaire-de-lourdes-lourdes_TFOFMAMIP065V519138/"},
-        {"label": "Concert Chorale du Lavedan – JDS", "url": "https://www.jds.fr/concerts/concerts-de-noel/concert-de-noel-par-la-chorale-du-lavedan-1414732_A"},
-        {"label": "Concert Eths d'Azu – Unidivers", "url": "https://unidivers.fr/event/concert-de-noel-choeur-dhommes-montagnards-eths-dazu-argeles-gazost-hautes-pyrenees-2025-12-29/"}
-      ]
+        {
+          "label": "Village de Noël – Tourisme Occitanie",
+          "url": "https://www.tourisme-occitanie.com/fr/fiche/fete-et-manifestation/village-de-noel-lourdes_TFOFMAMIP065V52QYGA/"
+        },
+        {
+          "label": "Grande Parade de Noël – Tourisme Occitanie",
+          "url": "https://www.tourisme-occitanie.com/fr/fiche/fete-et-manifestation/grande-parade-de-noel-lourdes_TFOFMAMIP065V52QZ7T/"
+        },
+        {
+          "label": "Noël au Sanctuaire – Tourisme Occitanie",
+          "url": "https://www.tourisme-occitanie.com/fr/fiche/fete-et-manifestation/noel-au-sanctuaire-de-lourdes-lourdes_TFOFMAMIP065V519138/"
+        },
+        {
+          "label": "Concert Chorale du Lavedan – JDS",
+          "url": "https://www.jds.fr/concerts/concerts-de-noel/concert-de-noel-par-la-chorale-du-lavedan-1414732_A"
+        },
+        {
+          "label": "Concert Eths d'Azu – Unidivers",
+          "url": "https://unidivers.fr/event/concert-de-noel-choeur-dhommes-montagnards-eths-dazu-argeles-gazost-hautes-pyrenees-2025-12-29/"
+        }
+      ],
+      "de": {
+        "title": "Weihnachten in Lourdes und im Tal der Gaves: das Dezemberprogramm",
+        "summary": "Weihnachtsdorf, große Parade, Feiern im Heiligtum und Konzerte von Bergchören: Der Dezember ist rund um die Wohnung ein zauberhafter Monat.",
+        "body": [
+          "In Lourdes öffnet das Weihnachtsdorf am Sonntag, dem 13. Dezember, mit Ständen für Kunsthandwerk und regionale Produkte, heißen Getränken, Leckereien und Fotos mit dem Weihnachtsmann. Am Samstag, dem 19. Dezember, belebt die große Weihnachtsparade die Innenstadt.",
+          "Vom 19. Dezember bis zum 3. Januar feiert das Heiligtum von Lourdes Weihnachten mit einem für alle offenen Programm an Feiern. Am 24. und 31. Dezember bieten viele Restaurants der Stadt Festmenüs an: Reservieren Sie rechtzeitig, wenn Sie als Gruppe kommen.",
+          "In Argelès-Gazost, eine Viertelstunde von der Wohnung entfernt, finden in der Kirche Saint-Saturnin mehrere Weihnachtskonzerte statt: der Chor des Lavedan am 13. Dezember (kostenlos), die Chanteurs Montagnards Ariélès am 19. Dezember und der Männerchor Eths d'Azu am Sonntag, dem 27. Dezember, um 17 Uhr (kostenlos). Der Dienstagsmarkt, den es seit 1292 gibt, versammelt bis zum Jahresende Händler und Erzeuger aus dem Tal.",
+          "Termine und Uhrzeiten können sich ändern: Erkundigen Sie sich vor Ihrem Besuch bei den Veranstaltern."
+        ]
+      },
+      "ru": {
+        "title": "Рождество в Лурде и долине Гав: программа на декабрь",
+        "summary": "Рождественская деревня, большой парад, торжества в Святилище и концерты горных хоров: декабрь — волшебный месяц рядом с апартаментами.",
+        "body": [
+          "В Лурде рождественская деревня открывается в воскресенье, 13 декабря: прилавки с ремёслами и местными продуктами, горячие напитки, сладости и фото с Дедом Морозом. В субботу, 19 декабря, центр города оживит большой рождественский парад.",
+          "С 19 декабря по 3 января Святилище Лурда празднует Рождество с программой торжеств, открытой для всех. 24 и 31 декабря многие рестораны города предлагают праздничные меню: если вы приезжаете группой, бронируйте заранее.",
+          "В Аржелес-Газост, в четверти часа от апартаментов, в церкви Сен-Сатюрнен пройдут рождественские концерты: хор Лаведана 13 декабря (бесплатно), Chanteurs Montagnards Ariélès 19 декабря и мужской хор Eths d'Azu в воскресенье, 27 декабря, в 17:00 (бесплатно). Рынок по вторникам, существующий с 1292 года, собирает торговцев и производителей долины до конца года.",
+          "Даты и время могут измениться: уточняйте у организаторов перед поездкой."
+        ]
+      },
+      "hi": {
+        "title": "लूर्द और गाव घाटी में क्रिसमस: दिसंबर का कार्यक्रम",
+        "summary": "क्रिसमस गाँव, बड़ी परेड, तीर्थस्थल में समारोह और पहाड़ी गायक मंडलियों के संगीत कार्यक्रम: अपार्टमेंट के आसपास दिसंबर एक जादुई महीना है।",
+        "body": [
+          "लूर्द में क्रिसमस गाँव रविवार, 13 दिसंबर को खुलता है, जिसमें हस्तशिल्प और स्थानीय उत्पादों के स्टॉल, गर्म पेय, मिठाइयाँ और सांता क्लॉज़ के साथ तस्वीरें होंगी। शनिवार, 19 दिसंबर को बड़ी क्रिसमस परेड शहर के केंद्र में रौनक लाएगी।",
+          "19 दिसंबर से 3 जनवरी तक लूर्द का तीर्थस्थल सभी के लिए खुले समारोहों के कार्यक्रम के साथ क्रिसमस मनाता है। 24 और 31 दिसंबर को शहर के कई रेस्तराँ त्योहार के विशेष मेन्यू देते हैं: समूह में आ रहे हों तो पहले से बुकिंग करें।",
+          "अपार्टमेंट से पंद्रह मिनट दूर Argelès-Gazost में, Saint-Saturnin चर्च में कई क्रिसमस संगीत कार्यक्रम होंगे: 13 दिसंबर को Lavedan गायक मंडली (निःशुल्क), 19 दिसंबर को Chanteurs Montagnards Ariélès, और रविवार 27 दिसंबर को शाम 5 बजे पुरुष गायक मंडली Eths d'Azu (निःशुल्क)। 1292 से लगने वाला मंगलवार का बाज़ार साल के अंत तक घाटी के व्यापारियों और उत्पादकों को एक साथ लाता है।",
+          "तारीखें और समय बदल सकते हैं: जाने से पहले आयोजकों से पुष्टि कर लें।"
+        ]
+      }
     },
     {
       "id": "2026-12-09-ski-stations-proches",
@@ -97,11 +142,53 @@
         ]
       },
       "sources": [
-        {"label": "Ouverture de Luz Ardiden – Tourisme Occitanie", "url": "https://www.tourisme-occitanie.com/fr/fiche/fete-et-manifestation/ouverture-de-la-station-luz-saint-sauveur_TFOFMAMIP065V52QQL8/"},
-        {"label": "Dates d'ouverture des stations – Skiinfo", "url": "https://www.skiinfo.fr/pyrenees/dates-ouverture-stations.html"},
-        {"label": "Cauterets – Skiinfo", "url": "https://www.skiinfo.fr/pyrenees/cauterets/photos-station-id522520.html"},
-        {"label": "Hautacam – Skiinfo", "url": "https://www.skiinfo.fr/pyrenees/hautacam/reseaux-sociaux.html"}
-      ]
+        {
+          "label": "Ouverture de Luz Ardiden – Tourisme Occitanie",
+          "url": "https://www.tourisme-occitanie.com/fr/fiche/fete-et-manifestation/ouverture-de-la-station-luz-saint-sauveur_TFOFMAMIP065V52QQL8/"
+        },
+        {
+          "label": "Dates d'ouverture des stations – Skiinfo",
+          "url": "https://www.skiinfo.fr/pyrenees/dates-ouverture-stations.html"
+        },
+        {
+          "label": "Cauterets – Skiinfo",
+          "url": "https://www.skiinfo.fr/pyrenees/cauterets/photos-station-id522520.html"
+        },
+        {
+          "label": "Hautacam – Skiinfo",
+          "url": "https://www.skiinfo.fr/pyrenees/hautacam/reseaux-sociaux.html"
+        }
+      ],
+      "de": {
+        "title": "Skisaison 2026-2027: die geöffneten Skigebiete in der Nähe der Wohnung",
+        "summary": "Luz Ardiden, Cauterets, Grand Tourmalet, Gavarnie und Hautacam: So öffnen die Skigebiete, die Aspin-en-Lavedan am nächsten liegen.",
+        "body": [
+          "Luz Ardiden eröffnete die Pyrenäen-Saison am 25. November 2026, etwa 40 Autominuten von der Wohnung entfernt. Cauterets und der Grand Tourmalet (La Mongie / Barèges) folgten am 5. Dezember. Cauterets plant, bis zum 18. April 2027 geöffnet zu bleiben.",
+          "Gavarnie-Gèdre öffnet am 19. Dezember, das Val d'Azun, ideal für Langlauf und Schneeschuhwandern, am 26. Dezember.",
+          "Hautacam, das Familien-Skigebiet auf 1.500 m über Argelès-Gazost, liegt der Wohnung am nächsten: Die Eröffnung ist für den 9. Januar 2027 geplant, mit Blick auf den Pic du Midi, Gavarnie und das ganze Tal.",
+          "Diese Termine sind Richtwerte und hängen von der Schneelage ab: Prüfen Sie vor der Abfahrt die Website des jeweiligen Skigebiets. Der Parkplatz für mehrere Autos erleichtert Ausflüge in den Schnee in der Gruppe."
+        ]
+      },
+      "ru": {
+        "title": "Сезон 2026-2027: горнолыжные курорты, открытые рядом с апартаментами",
+        "summary": "Люз-Арриден, Котре, Гран-Турмале, Гаварни и Отакам: когда открываются курорты, ближайшие к Аспен-ан-Лаведан.",
+        "body": [
+          "Люз-Арриден открыл пиренейский сезон 25 ноября 2026 года — это около 40 минут на машине от апартаментов. Котре и Гран-Турмале (Ла-Монжи / Бареж) открылись 5 декабря. Котре планирует работать до 18 апреля 2027 года.",
+          "Гаварни-Жедр открывается 19 декабря, а Валь-д'Азюн, идеальный для беговых лыж и снегоступов, — 26 декабря.",
+          "Отакам, семейный курорт на высоте 1500 м над Аржелес-Газост, ближе всего к апартаментам: открытие запланировано на 9 января 2027 года, с видом на Пик-дю-Миди, Гаварни и всю долину.",
+          "Эти даты ориентировочные и зависят от снега: перед поездкой проверьте сайт каждого курорта. Парковка для нескольких машин облегчает групповые поездки в горы."
+        ]
+      },
+      "hi": {
+        "title": "स्की सीज़न 2026-2027: अपार्टमेंट के पास खुले स्की रिसॉर्ट",
+        "summary": "Luz Ardiden, Cauterets, Grand Tourmalet, Gavarnie और Hautacam: Aspin-en-Lavedan के सबसे नज़दीकी रिसॉर्ट कब खुलते हैं।",
+        "body": [
+          "Luz Ardiden ने 25 नवंबर 2026 को पिरेनीज़ का सीज़न शुरू किया, जो अपार्टमेंट से कार द्वारा लगभग 40 मिनट है। Cauterets और Grand Tourmalet (La Mongie / Barèges) 5 दिसंबर को खुले। Cauterets 18 अप्रैल 2027 तक खुला रहने की योजना बना रहा है।",
+          "Gavarnie-Gèdre 19 दिसंबर को खुलता है, और क्रॉस-कंट्री स्कीइंग व स्नोशू के लिए आदर्श Val d'Azun 26 दिसंबर को।",
+          "Argelès-Gazost के ऊपर 1,500 मीटर पर परिवारों का रिसॉर्ट Hautacam अपार्टमेंट के सबसे पास है: इसका खुलना 9 जनवरी 2027 को तय है, जहाँ से Pic du Midi, Gavarnie और पूरी घाटी दिखती है।",
+          "ये तारीखें अनुमानित हैं और बर्फ़ पर निर्भर करती हैं: निकलने से पहले हर रिसॉर्ट की वेबसाइट देखें। कई कारों की पार्किंग समूह में बर्फ़ तक जाना आसान बनाती है।"
+        ]
+      }
     }
   ]
 }

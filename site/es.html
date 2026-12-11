@@ -64,9 +64,12 @@
 <link rel="alternate" hreflang="en" href="https://appartement-pyrenees-aspin.netlify.app/en.html">
 <link rel="alternate" hreflang="es" href="https://appartement-pyrenees-aspin.netlify.app/es.html">
 <link rel="alternate" hreflang="it" href="https://appartement-pyrenees-aspin.netlify.app/it.html">
+<link rel="alternate" hreflang="de" href="https://appartement-pyrenees-aspin.netlify.app/de.html">
+<link rel="alternate" hreflang="ru" href="https://appartement-pyrenees-aspin.netlify.app/ru.html">
+<link rel="alternate" hreflang="hi" href="https://appartement-pyrenees-aspin.netlify.app/hi.html">
 <link rel="alternate" hreflang="x-default" href="https://appartement-pyrenees-aspin.netlify.app/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Serif+Devanagari:wght@500;600&display=swap">
 <style>
 /* VOICE chaleureux, bohème chic : lin, bois clair, herbes séchées, montagne
    IDEA le carnet d'une maison d'hôtes bohème : arches, papier lin, vert sauge
@@ -78,8 +81,8 @@
 :root,:root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0;color:var(--ink)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.65 Jost,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond","Noto Serif Devanagari",Georgia,serif;font-weight:500;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0;color:var(--ink)}
 h2{font-size:clamp(36px,4.6vw,52px)}
 h2::after{content:"";display:block;width:56px;height:2px;margin-top:14px;background:var(--clay);border-radius:2px}
 p{margin:0 0 1em}
@@ -107,8 +110,11 @@ img,svg{max-width:100%}
 .langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px}
 .langs a{display:grid;place-items:center;min-width:34px;height:32px;border-radius:999px;font-size:13px;font-weight:600;color:var(--soft);text-decoration:none}
 .langs a[aria-current]{background:var(--green);color:var(--btnink)}
-.lang-sel{display:none;height:40px;padding:0 28px 0 12px;border:1px solid var(--line);border-radius:999px;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%234d6a43'/%3E%3C/svg%3E") no-repeat right 11px center;color:var(--green);font:600 16px Jost,system-ui,sans-serif;-webkit-appearance:none;appearance:none;flex:none}
-@media(max-width:600px){.langs{display:none}.lang-sel{display:block}}
+.lang-sel{height:40px;padding:0 28px 0 12px;border:1px solid var(--line);border-radius:999px;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%234d6a43'/%3E%3C/svg%3E") no-repeat right 11px center;color:var(--green);font:600 16px Jost,system-ui,sans-serif;-webkit-appearance:none;appearance:none;flex:none;display:block}
+.lang-sel{font-family:Jost,"Noto Sans Devanagari",system-ui,sans-serif}
+footer .langs{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px;border:0;padding:0}
+footer .langs a{display:inline;min-width:0;height:auto;font-size:14px;color:#e9dcc6}
+footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;font-weight:600}
 @media(max-width:600px){.nav nav{display:none}.logo{font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1 1 auto}.nav .btn{min-height:40px;padding:0 16px;flex:none}.nav .wrap{flex-wrap:nowrap;gap:12px}}
 </style>
 <header class="nav"><div class="wrap">
@@ -122,8 +128,7 @@ img,svg{max-width:100%}
     <a href="#infos">Información práctica</a>
     <a href="#questions">Preguntas</a>
   </nav>
-  <div class="langs" aria-label="Idioma"><a href="index.html" hreflang="fr" lang="fr">FR</a><a href="en.html" hreflang="en" lang="en">EN</a><a href="es.html" hreflang="es" lang="es" aria-current="page">ES</a><a href="it.html" hreflang="it" lang="it">IT</a></div>
-  <select class="lang-sel" id="langSel" aria-label="Idioma"><option value="index.html">FR</option><option value="en.html">EN</option><option value="es.html" selected>ES</option><option value="it.html">IT</option></select>
+  <select class="lang-sel" id="langSel" aria-label="Idioma"><option value="index.html">Français</option><option value="en.html">English</option><option value="es.html" selected>Español</option><option value="it.html">Italiano</option><option value="de.html">Deutsch</option><option value="ru.html">Русский</option><option value="hi.html">हिन्दी</option></select>
   <a class="btn book" href="#reserver">Reservar</a>
 </div></header>
 
@@ -191,7 +196,7 @@ img,svg{max-width:100%}
     <h2>Un alojamiento de gran capacidad, pensado para grupos</h2>
     <p style="margin-top:18px">Un apartamento de 120 m² con una decoración bohemia y acogedora, pensado para familias y grupos de hasta 10 personas: familia, amigos, peregrinos camino de Lourdes, senderistas o esquiadores. Todo el confort de una casa rural, a dos pasos de la ciudad. La gran cocina abierta, el comedor y el acogedor salón permiten disfrutar de verdaderas veladas juntos después de un día en la montaña.</p>
     <p>Cada uno de los tres dormitorios tiene su propio baño con aseo: todos conservan su intimidad. El apartamento tiene aire acondicionado y se abre a un balcón con vistas al valle y a las montañas.</p>
-    <p>Productos de limpieza y ropa de cama ecológicos. Aparcamiento gratuito para varios coches y senderos de senderismo y bicicleta de montaña por todas partes.</p>
+    <p>Productos de higiene y limpieza ecológicos. Aparcamiento gratuito para varios coches y senderos de senderismo y bicicleta de montaña por todas partes.</p>
     <img class="arch" src="photos/0408.jpg" alt="Decoración bohemia del apartamento familiar en Lourdes: aparador de madera y hierba de las pampas" loading="lazy">
   </div>
   <div class="box">
@@ -403,7 +408,8 @@ footer b{color:#f3ede2;font-family:"Cormorant Garamond",serif;font-style:italic;
 footer a{color:#e9dcc6}
 </style>
 <footer class="band" style="padding-block:28px"><div class="wrap">
-  <div><b>Appartement Spacieux · Lourdes</b><br>Alojamiento para grupos y familias cerca de Lourdes · Aspin-en-Lavedan, 65100 · Hautes-Pyrénées<br>Sus anfitriones: Frédéric, Florent et Vincent</div>
+  <div><b>Appartement Spacieux · Lourdes</b><br>Alojamiento para grupos y familias cerca de Lourdes · Aspin-en-Lavedan, 65100 · Hautes-Pyrénées<br>Sus anfitriones: Frédéric, Florent et Vincent
+  <div class="langs" aria-label="Idioma"><a href="index.html" hreflang="fr" lang="fr">Français</a><a href="en.html" hreflang="en" lang="en">English</a><a href="es.html" hreflang="es" lang="es" aria-current="page">Español</a><a href="it.html" hreflang="it" lang="it">Italiano</a><a href="de.html" hreflang="de" lang="de">Deutsch</a><a href="ru.html" hreflang="ru" lang="ru">Русский</a><a href="hi.html" hreflang="hi" lang="hi">हिन्दी</a></div></div>
   <div>Contacto: <a href="mailto:frederic.joly@ethikk-immo.fr">frederic.joly@ethikk-immo.fr</a><br><a href="tel:+33615535199">+33 6 15 53 51 99</a></div>
 </div></footer>
 
@@ -487,13 +493,16 @@ footer a{color:#e9dcc6}
     fr: {read: "Lire l'article", src: 'Sources', empty: 'Les premiers articles arrivent bientôt.', loc: 'fr-FR'},
     en: {read: 'Read the article', src: 'Sources', empty: 'The first articles are coming soon.', loc: 'en-GB'},
     es: {read: 'Leer el artículo', src: 'Fuentes', empty: 'Los primeros artículos llegarán pronto.', loc: 'es-ES'},
-    it: {read: "Leggi l'articolo", src: 'Fonti', empty: 'I primi articoli arriveranno presto.', loc: 'it-IT'}
+    it: {read: "Leggi l'articolo", src: 'Fonti', empty: 'I primi articoli arriveranno presto.', loc: 'it-IT'},
+    de: {read: 'Artikel lesen', src: 'Quellen', empty: 'Die ersten Artikel erscheinen in Kürze.', loc: 'de-DE'},
+    ru: {read: 'Читать статью', src: 'Источники', empty: 'Первые статьи скоро появятся.', loc: 'ru-RU'},
+    hi: {read: 'लेख पढ़ें', src: 'स्रोत', empty: 'पहले लेख जल्द ही आएँगे।', loc: 'hi-IN'}
   }[L] || {};
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const newsEl = document.getElementById('news');
   let all = [], shown = 4;
   const fmt = d => { const [y,m,dd] = String(d).split('-').map(Number); try { return new Date(y, m-1, dd).toLocaleDateString(T.loc, {day:'numeric', month:'long', year:'numeric'}); } catch (_) { return esc(d); } };
-  const card = a => { const t = a[L] || a.fr || {}; const safe = u => /^https?:\/\//.test(u) ? esc(u) : '#';
+  const card = a => { const t = a[L] || a.en || a.fr || {}; const safe = u => /^https?:\/\//.test(u) ? esc(u) : '#';
     return `<article class="card"><p class="meta">${esc(fmt(a.date))} · ${esc(a.place)}</p><h3>${esc(t.title)}</h3><p class="sum">${esc(t.summary)}</p><details><summary>${T.read}</summary>${(t.body||[]).map(p => `<p>${esc(p)}</p>`).join('')}${(a.sources||[]).length ? `<p class="src">${T.src} : ${a.sources.map(s => `<a href="${safe(s.url)}" rel="noopener">${esc(s.label)}</a>`).join(' · ')}</p>` : ''}</details></article>`; };
   const renderNews = () => { newsEl.innerHTML = all.length ? all.slice(0, shown).map(card).join('') : `<p>${T.empty}</p>`; document.getElementById('moreWrap').hidden = all.length <= shown; };
   document.getElementById('more').addEventListener('click', () => { shown += 4; renderNews(); });
