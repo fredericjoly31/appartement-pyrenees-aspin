@@ -54,7 +54,7 @@
     {"@type": "Question", "name": "¿Es una casa rural o un apartamento?", "acceptedAnswer": {"@type": "Answer", "text": "Un apartamento entero de 120 m², alquilado como una casa rural: gran cocina equipada, salón, comedor para 10, balcón con vistas y llegada autónoma."}},
     {"@type": "Question", "name": "¿Hay aparcamiento para varios coches?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, el aparcamiento es gratuito y tiene sitio para varios coches, práctico para grupos."}},
     {"@type": "Question", "name": "¿Se admiten mascotas?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, se admiten mascotas."}},
-    {"@type": "Question", "name": "¿Cómo reservar directamente?", "acceptedAnswer": {"@type": "Answer", "text": "Escríbanos a frederic.joly@ethikk-immo.fr o llame al +33 6 15 53 51 99: le indicamos la disponibilidad y reservamos directamente con usted, un 15 % más barato que en las plataformas. La reserva en línea estará disponible pronto."}}
+    {"@type": "Question", "name": "¿Cómo reservar directamente?", "acceptedAnswer": {"@type": "Answer", "text": "Con el botón «Ver disponibilidad»: elija sus fechas y reserve en línea en la plataforma segura de nuestra conserjería asociada, hasta un 15 % más barato que en las plataformas. También puede escribirnos a frederic.joly@ethikk-immo.fr o llamarnos al +33 6 15 53 51 99."}}
   ]
 }
 </script>
@@ -192,7 +192,7 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
         </ul>
         <div class="cta">
           <a class="btn book" href="#reserver">Ver disponibilidad</a>
-          <small>Reserve directamente: un 15 % más barato que en las plataformas</small>
+          <small>Reserve directamente: hasta un 15 % más barato que en las plataformas</small>
         </div>
       </div>
     </div>
@@ -426,7 +426,7 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
     <details><summary>¿Es una casa rural o un apartamento?</summary><p>Un apartamento entero de 120 m², alquilado como una casa rural: gran cocina equipada, salón, comedor para 10, balcón con vistas y llegada autónoma.</p></details>
     <details><summary>¿Hay aparcamiento para varios coches?</summary><p>Sí, el aparcamiento es gratuito y tiene sitio para varios coches, práctico para grupos.</p></details>
     <details><summary>¿Se admiten mascotas?</summary><p>Sí, se admiten mascotas.</p></details>
-    <details><summary>¿Cómo reservar directamente?</summary><p>Escríbanos a frederic.joly@ethikk-immo.fr o llame al +33 6 15 53 51 99: le indicamos la disponibilidad y reservamos directamente con usted, un 15 % más barato que en las plataformas. La reserva en línea estará disponible pronto.</p></details>
+    <details><summary>¿Cómo reservar directamente?</summary><p>Con el botón «Ver disponibilidad»: elija sus fechas y reserve en línea en la plataforma segura de nuestra conserjería asociada, hasta un 15 % más barato que en las plataformas. También puede escribirnos a frederic.joly@ethikk-immo.fr o llamarnos al +33 6 15 53 51 99.</p></details>
   </div>
 </div></section>
 
@@ -438,15 +438,17 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
 .book-band .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:24px 48px;align-items:center}
 .book-band p{color:#cfd6c4;font-size:17px;margin:12px 0 0}
 .book-band .btn{min-height:56px;font-size:18px;padding:0 32px}
+.book-band .bookc .btn:not(.main){background:transparent;color:#f3ede2;border:1px solid #9fb092;min-height:48px;font-size:16px;padding:0 22px}
+.book-band .bookc .btn:not(.main):hover{background:rgba(255,255,255,.08)}
 .bookc{display:flex;flex-wrap:wrap;gap:12px}
 @media(max-width:700px){.book-band .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band book-band" id="reserver"><div class="wrap">
   <div>
     <h2>Reserve directamente su apartamento en Lourdes</h2>
-    <p>La reserva en línea llegará muy pronto. Mientras tanto, escríbanos o llámenos para consultar la disponibilidad y reservar directamente: pagará un 15 % menos que en las plataformas de reserva.</p>
+    <p>Consulte el calendario, elija sus fechas y reserve en línea en la plataforma segura de nuestra conserjería asociada: hasta un 15 % más barato que en las plataformas de reserva. ¿Alguna pregunta? Escríbanos o llámenos.</p>
   </div>
-  <div class="bookc"><a class="btn" href="mailto:frederic.joly@ethikk-immo.fr">Escríbanos</a><a class="btn" href="tel:+33615535199">+33 6 15 53 51 99</a></div>
+  <div class="bookc"><a class="btn book main" href="#reserver">Ver disponibilidad</a><a class="btn" href="mailto:frederic.joly@ethikk-immo.fr">Escríbanos</a><a class="btn" href="tel:+33615535199">+33 6 15 53 51 99</a></div>
 </div></section>
 
 <style>
@@ -464,7 +466,7 @@ footer a{color:#e9dcc6}
 <script>
 {
   // Collez ici le lien de réservation directe fourni par la conciergerie (Hostaway)
-  const RESERVATION = "";
+  const RESERVATION = "https://reservation.etikconciergerie.fr/listings/566686";
 
   if (RESERVATION) {
     for (const a of document.querySelectorAll('a.book')) { a.href = RESERVATION; a.target = "_blank"; a.rel = "noopener"; }

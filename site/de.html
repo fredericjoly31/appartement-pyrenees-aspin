@@ -54,7 +54,7 @@
     {"@type": "Question", "name": "Ist es ein Ferienhaus oder eine Wohnung?", "acceptedAnswer": {"@type": "Answer", "text": "Eine ganze 120 m² große Wohnung, vermietet wie ein Ferienhaus: große ausgestattete Küche, Wohnzimmer, Essbereich für 10, Balkon mit Aussicht und selbstständiger Check-in."}},
     {"@type": "Question", "name": "Gibt es Parkplätze für mehrere Autos?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, der Parkplatz vor Ort ist kostenlos und bietet Platz für mehrere Autos, praktisch für Gruppen."}},
     {"@type": "Question", "name": "Sind Haustiere erlaubt?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, Haustiere sind willkommen."}},
-    {"@type": "Question", "name": "Wie kann ich direkt buchen?", "acceptedAnswer": {"@type": "Answer", "text": "Schreiben Sie uns an frederic.joly@ethikk-immo.fr oder rufen Sie +33 6 15 53 51 99 an: Wir nennen Ihnen die freien Termine und buchen direkt mit Ihnen, 15 % günstiger als auf den Plattformen. Die Online-Buchung ist bald verfügbar."}}
+    {"@type": "Question", "name": "Wie kann ich direkt buchen?", "acceptedAnswer": {"@type": "Answer", "text": "Über die Schaltfläche „Verfügbarkeit ansehen“: Wählen Sie Ihre Daten und buchen Sie online auf der sicheren Plattform unserer Partner-Concierge, bis zu 15 % günstiger als auf den Plattformen. Sie können uns auch an frederic.joly@ethikk-immo.fr schreiben oder +33 6 15 53 51 99 anrufen."}}
   ]
 }
 </script>
@@ -192,7 +192,7 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
         </ul>
         <div class="cta">
           <a class="btn book" href="#reserver">Verfügbarkeit ansehen</a>
-          <small>Direkt buchen: 15 % günstiger als auf Buchungsplattformen</small>
+          <small>Direkt buchen: bis zu 15 % günstiger als auf Buchungsplattformen</small>
         </div>
       </div>
     </div>
@@ -426,7 +426,7 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
     <details><summary>Ist es ein Ferienhaus oder eine Wohnung?</summary><p>Eine ganze 120 m² große Wohnung, vermietet wie ein Ferienhaus: große ausgestattete Küche, Wohnzimmer, Essbereich für 10, Balkon mit Aussicht und selbstständiger Check-in.</p></details>
     <details><summary>Gibt es Parkplätze für mehrere Autos?</summary><p>Ja, der Parkplatz vor Ort ist kostenlos und bietet Platz für mehrere Autos, praktisch für Gruppen.</p></details>
     <details><summary>Sind Haustiere erlaubt?</summary><p>Ja, Haustiere sind willkommen.</p></details>
-    <details><summary>Wie kann ich direkt buchen?</summary><p>Schreiben Sie uns an frederic.joly@ethikk-immo.fr oder rufen Sie +33 6 15 53 51 99 an: Wir nennen Ihnen die freien Termine und buchen direkt mit Ihnen, 15 % günstiger als auf den Plattformen. Die Online-Buchung ist bald verfügbar.</p></details>
+    <details><summary>Wie kann ich direkt buchen?</summary><p>Über die Schaltfläche „Verfügbarkeit ansehen“: Wählen Sie Ihre Daten und buchen Sie online auf der sicheren Plattform unserer Partner-Concierge, bis zu 15 % günstiger als auf den Plattformen. Sie können uns auch an frederic.joly@ethikk-immo.fr schreiben oder +33 6 15 53 51 99 anrufen.</p></details>
   </div>
 </div></section>
 
@@ -438,15 +438,17 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
 .book-band .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:24px 48px;align-items:center}
 .book-band p{color:#cfd6c4;font-size:17px;margin:12px 0 0}
 .book-band .btn{min-height:56px;font-size:18px;padding:0 32px}
+.book-band .bookc .btn:not(.main){background:transparent;color:#f3ede2;border:1px solid #9fb092;min-height:48px;font-size:16px;padding:0 22px}
+.book-band .bookc .btn:not(.main):hover{background:rgba(255,255,255,.08)}
 .bookc{display:flex;flex-wrap:wrap;gap:12px}
 @media(max-width:700px){.book-band .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band book-band" id="reserver"><div class="wrap">
   <div>
     <h2>Buchen Sie Ihre Wohnung in Lourdes direkt</h2>
-    <p>Die Online-Buchung kommt in Kürze. Bis dahin schreiben Sie uns oder rufen Sie an, um die Verfügbarkeit zu erfahren und direkt zu buchen: Sie zahlen 15 % weniger als auf Buchungsplattformen.</p>
+    <p>Sehen Sie den Kalender ein, wählen Sie Ihre Daten und buchen Sie online auf der sicheren Plattform unserer Partner-Concierge: bis zu 15 % günstiger als auf Buchungsplattformen. Fragen? Schreiben Sie uns oder rufen Sie an.</p>
   </div>
-  <div class="bookc"><a class="btn" href="mailto:frederic.joly@ethikk-immo.fr">Schreiben Sie uns</a><a class="btn" href="tel:+33615535199">+33 6 15 53 51 99</a></div>
+  <div class="bookc"><a class="btn book main" href="#reserver">Verfügbarkeit ansehen</a><a class="btn" href="mailto:frederic.joly@ethikk-immo.fr">Schreiben Sie uns</a><a class="btn" href="tel:+33615535199">+33 6 15 53 51 99</a></div>
 </div></section>
 
 <style>
@@ -464,7 +466,7 @@ footer a{color:#e9dcc6}
 <script>
 {
   // Collez ici le lien de réservation directe fourni par la conciergerie (Hostaway)
-  const RESERVATION = "";
+  const RESERVATION = "https://reservation.etikconciergerie.fr/listings/566686";
 
   if (RESERVATION) {
     for (const a of document.querySelectorAll('a.book')) { a.href = RESERVATION; a.target = "_blank"; a.rel = "noopener"; }

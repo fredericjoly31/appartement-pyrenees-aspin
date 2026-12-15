@@ -160,3 +160,32 @@ TR_V3 = {
   'out_note': 'ये गतिविधियाँ स्थानीय सेवा प्रदाताओं और स्थलों द्वारा दी जाती हैं: तारीखें, शुल्क, उम्र और शर्तें उनसे पूछ लें।',
  },
 }
+
+# Mise à jour du 15/12/2026 : lien de réservation Etik Conciergerie, « jusqu'à 15 % ».
+KEYS_V3 += [
+  ('cta_small', "Réservez en direct : jusqu'à 15 % moins cher que sur les plateformes"),
+  ('book_p', "Consultez le calendrier, choisissez vos dates et réservez en ligne sur la plateforme sécurisée de notre conciergerie partenaire : jusqu'à 15 % moins cher que sur les plateformes de réservation. Une question ? Écrivez-nous ou appelez-nous."),
+  ('a6', "Avec le bouton « Voir les disponibilités » : vous choisissez vos dates et réservez en ligne sur la plateforme sécurisée de notre conciergerie partenaire, jusqu'à 15 % moins cher que sur les plateformes. Vous pouvez aussi nous écrire à frederic.joly@ethikk-immo.fr ou nous appeler au 06 15 53 51 99."),
+]
+_V4 = {
+ 'en': ('Book direct: up to 15% cheaper than on booking platforms',
+        "See the calendar, choose your dates and book online on our partner concierge's secure platform: up to 15% cheaper than on booking platforms. Any questions? Email or call us.",
+        "Use the “Check availability” button: choose your dates and book online on our partner concierge's secure platform, up to 15% cheaper than on booking platforms. You can also email us at frederic.joly@ethikk-immo.fr or call +33 6 15 53 51 99."),
+ 'es': ('Reserve directamente: hasta un 15 % más barato que en las plataformas',
+        'Consulte el calendario, elija sus fechas y reserve en línea en la plataforma segura de nuestra conserjería asociada: hasta un 15 % más barato que en las plataformas de reserva. ¿Alguna pregunta? Escríbanos o llámenos.',
+        'Con el botón «Ver disponibilidad»: elija sus fechas y reserve en línea en la plataforma segura de nuestra conserjería asociada, hasta un 15 % más barato que en las plataformas. También puede escribirnos a frederic.joly@ethikk-immo.fr o llamarnos al +33 6 15 53 51 99.'),
+ 'it': ('Prenotate direttamente: fino al 15% in meno rispetto alle piattaforme',
+        'Consultate il calendario, scegliete le date e prenotate online sulla piattaforma sicura del nostro servizio di concierge partner: fino al 15% in meno rispetto alle piattaforme di prenotazione. Domande? Scriveteci o chiamateci.',
+        'Con il pulsante «Verifica disponibilità»: scegliete le date e prenotate online sulla piattaforma sicura del nostro servizio di concierge partner, fino al 15% in meno rispetto alle piattaforme. Potete anche scriverci a frederic.joly@ethikk-immo.fr o chiamarci al +33 6 15 53 51 99.'),
+ 'de': ('Direkt buchen: bis zu 15 % günstiger als auf Buchungsplattformen',
+        'Sehen Sie den Kalender ein, wählen Sie Ihre Daten und buchen Sie online auf der sicheren Plattform unserer Partner-Concierge: bis zu 15 % günstiger als auf Buchungsplattformen. Fragen? Schreiben Sie uns oder rufen Sie an.',
+        'Über die Schaltfläche „Verfügbarkeit ansehen“: Wählen Sie Ihre Daten und buchen Sie online auf der sicheren Plattform unserer Partner-Concierge, bis zu 15 % günstiger als auf den Plattformen. Sie können uns auch an frederic.joly@ethikk-immo.fr schreiben oder +33 6 15 53 51 99 anrufen.'),
+ 'ru': ('Бронируйте напрямую: до 15 % дешевле, чем на платформах',
+        'Посмотрите календарь, выберите даты и забронируйте онлайн на защищённой платформе нашей партнёрской консьерж-службы: до 15 % дешевле, чем на платформах бронирования. Есть вопросы? Напишите или позвоните нам.',
+        'Нажмите кнопку «Посмотреть свободные даты»: выберите даты и забронируйте онлайн на защищённой платформе нашей партнёрской консьерж-службы, до 15 % дешевле, чем на платформах. Можно также написать нам на frederic.joly@ethikk-immo.fr или позвонить по номеру +33 6 15 53 51 99.'),
+ 'hi': ('सीधे बुक करें: प्लेटफ़ॉर्म से 15% तक सस्ता',
+        'कैलेंडर देखें, अपनी तारीखें चुनें और हमारी साझेदार कंसीयर्ज सेवा के सुरक्षित प्लेटफ़ॉर्म पर ऑनलाइन बुक करें: बुकिंग प्लेटफ़ॉर्म से 15% तक सस्ता। कोई सवाल? हमें लिखें या कॉल करें।',
+        '“उपलब्धता देखें” बटन से: अपनी तारीखें चुनें और हमारी साझेदार कंसीयर्ज सेवा के सुरक्षित प्लेटफ़ॉर्म पर ऑनलाइन बुक करें, प्लेटफ़ॉर्म से 15% तक सस्ता। आप हमें frederic.joly@ethikk-immo.fr पर लिख भी सकते हैं या +33 6 15 53 51 99 पर कॉल कर सकते हैं।'),
+}
+for _l, (_c, _b, _a) in _V4.items():
+    TR_V3[_l].update({'cta_small': _c, 'book_p': _b, 'a6': _a})

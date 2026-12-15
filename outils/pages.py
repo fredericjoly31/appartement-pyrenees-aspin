@@ -303,6 +303,18 @@ exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'pages_mor
 for _k in SLUGS:
     SLUGS[_k].update(SLUGS_MORE[_k]); THEMES[_k].update(THEMES_MORE[_k])
 UI.update(UI_MORE)
+BOOK = 'https://reservation.etikconciergerie.fr/listings/566686'
+_V4 = {
+ 'fr': ('Réservez vos dates', "Consultez le calendrier et réservez en ligne sur la plateforme sécurisée de notre conciergerie partenaire, jusqu'à 15 % moins cher que sur les plateformes. Une question ? Écrivez-nous ou appelez-nous.", 'Voir les disponibilités'),
+ 'en': ('Book your dates', "See the calendar and book online on our partner concierge's secure platform, up to 15% cheaper than on booking platforms. Any questions? Email or call us.", 'Check availability'),
+ 'es': ('Reserve sus fechas', 'Consulte el calendario y reserve en línea en la plataforma segura de nuestra conserjería asociada, hasta un 15 % más barato que en las plataformas. ¿Alguna pregunta? Escríbanos o llámenos.', 'Ver disponibilidad'),
+ 'it': ('Prenotate le vostre date', 'Consultate il calendario e prenotate online sulla piattaforma sicura del nostro servizio di concierge partner, fino al 15% in meno rispetto alle piattaforme. Domande? Scriveteci o chiamateci.', 'Verifica disponibilità'),
+ 'de': ('Buchen Sie Ihre Daten', 'Sehen Sie den Kalender ein und buchen Sie online auf der sicheren Plattform unserer Partner-Concierge, bis zu 15 % günstiger als auf den Plattformen. Fragen? Schreiben Sie uns oder rufen Sie an.', 'Verfügbarkeit ansehen'),
+ 'ru': ('Забронируйте даты', 'Посмотрите календарь и забронируйте онлайн на защищённой платформе нашей партнёрской консьерж-службы, до 15 % дешевле, чем на платформах. Есть вопросы? Напишите или позвоните нам.', 'Посмотреть свободные даты'),
+ 'hi': ('अपनी तारीखें बुक करें', 'कैलेंडर देखें और हमारी साझेदार कंसीयर्ज सेवा के सुरक्षित प्लेटफ़ॉर्म पर ऑनलाइन बुक करें, प्लेटफ़ॉर्म से 15% तक सस्ता। कोई सवाल? हमें लिखें या कॉल करें।', 'उपलब्धता देखें'),
+}
+for _l, (_h, _p, _c) in _V4.items():
+    UI[_l].update({'contact_h': _h, 'contact_p': _p, 'cta': _c})
 
 CSS = """:root{color-scheme:light;--bg:#f8f3eb;--ink:#2e2a23;--soft:#6c6558;--green:#4d6a43;--deep:#2f3f2b;--sky:#efe5d4;--btnink:#fbf7f0;--clay:#b06f45;--panel:#f0e7d8;--line:#e2d6c2}
 *{box-sizing:border-box;min-width:0}
@@ -373,6 +385,7 @@ footer .langs a[aria-current]{color:#fff;text-decoration:none;font-weight:600}
 .contact p{color:#cfd6c4;font-size:17px;margin:12px 0 0}
 .contact .btn{background:#e9dcc6;color:#2f3f2b;min-height:56px;font-size:18px}
 .bookc{display:flex;flex-wrap:wrap;gap:12px}
+.contact .bookc .btn:not(.main){background:transparent;color:#f3ede2;border:1px solid #9fb092;min-height:48px;font-size:16px}
 @media(max-width:700px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
 footer{background:var(--deep);color:#cfd6c4;border-top:1px solid #45573f;font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px}
@@ -433,7 +446,7 @@ def page(theme, lang):
   <nav class="inline" aria-label="Sections">{navlinks}</nav>
   <details class="menu" id="menu"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>{E(MENU[lang][0])}</span></summary><nav aria-label="Sections">{navlinks}</nav></details>
   <select class="lang-sel" id="langSel" aria-label="{E(u['lang'])}" onchange="location.href=this.value">{opts}</select>
-  <a class="btn" href="#contact">{E(u['book'])}</a>
+  <a class="btn" href="{BOOK}" target="_blank" rel="noopener">{E(u['book'])}</a>
 </div></header>
 
 <section class="band hero">
@@ -447,7 +460,7 @@ def page(theme, lang):
       <li><b>3</b><span>{E(u['baths'])}</span></li>
       <li><b>120 m²</b><span>{E(u['area'])}</span></li>
     </ul>
-    <div class="cta"><a class="btn" href="#contact">{E(u['cta'])}</a></div>
+    <div class="cta"><a class="btn" href="{BOOK}" target="_blank" rel="noopener">{E(u['cta'])}</a></div>
   </div>
   <img class="scene" src="photos/{t['photo']}.jpg" alt="{E(c['menu'])} – Appartement Spacieux · Lourdes" width="1600" height="1200">
 </section>
@@ -469,7 +482,7 @@ def page(theme, lang):
 
 <section class="band contact" id="contact"><div class="wrap">
   <div><h2>{E(u['contact_h'])}</h2><p>{E(u['contact_p'])}</p></div>
-  <div class="bookc"><a class="btn" href="mailto:{MAIL}">{E(u['mail'])}</a><a class="btn" href="tel:{TEL}">{E(u['tel'])}</a></div>
+  <div class="bookc"><a class="btn main" href="{BOOK}" target="_blank" rel="noopener">{E(u['cta'])}</a><a class="btn" href="mailto:{MAIL}">{E(u['mail'])}</a><a class="btn" href="tel:{TEL}">{E(u['tel'])}</a></div>
 </div></section>
 
 <footer class="band" style="padding-block:28px"><div class="wrap">

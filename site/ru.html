@@ -54,7 +54,7 @@
     {"@type": "Question", "name": "Это загородный дом или квартира?", "acceptedAnswer": {"@type": "Answer", "text": "Целые апартаменты площадью 120 м², которые сдаются как загородный дом: большая оборудованная кухня, гостиная, обеденная зона на 10 человек, балкон с видом и самостоятельный заезд."}},
     {"@type": "Question", "name": "Есть ли парковка для нескольких машин?", "acceptedAnswer": {"@type": "Answer", "text": "Да, бесплатная парковка на месте рассчитана на несколько машин — удобно для групп."}},
     {"@type": "Question", "name": "Можно ли с животными?", "acceptedAnswer": {"@type": "Answer", "text": "Да, можно с животными."}},
-    {"@type": "Question", "name": "Как забронировать напрямую?", "acceptedAnswer": {"@type": "Answer", "text": "Напишите нам на frederic.joly@ethikk-immo.fr или позвоните по номеру +33 6 15 53 51 99: мы сообщим свободные даты и забронируем напрямую, на 15 % дешевле, чем на платформах. Онлайн-бронирование скоро появится."}}
+    {"@type": "Question", "name": "Как забронировать напрямую?", "acceptedAnswer": {"@type": "Answer", "text": "Нажмите кнопку «Посмотреть свободные даты»: выберите даты и забронируйте онлайн на защищённой платформе нашей партнёрской консьерж-службы, до 15 % дешевле, чем на платформах. Можно также написать нам на frederic.joly@ethikk-immo.fr или позвонить по номеру +33 6 15 53 51 99."}}
   ]
 }
 </script>
@@ -192,7 +192,7 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
         </ul>
         <div class="cta">
           <a class="btn book" href="#reserver">Посмотреть свободные даты</a>
-          <small>Бронируйте напрямую: на 15 % дешевле, чем на платформах</small>
+          <small>Бронируйте напрямую: до 15 % дешевле, чем на платформах</small>
         </div>
       </div>
     </div>
@@ -426,7 +426,7 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
     <details><summary>Это загородный дом или квартира?</summary><p>Целые апартаменты площадью 120 м², которые сдаются как загородный дом: большая оборудованная кухня, гостиная, обеденная зона на 10 человек, балкон с видом и самостоятельный заезд.</p></details>
     <details><summary>Есть ли парковка для нескольких машин?</summary><p>Да, бесплатная парковка на месте рассчитана на несколько машин — удобно для групп.</p></details>
     <details><summary>Можно ли с животными?</summary><p>Да, можно с животными.</p></details>
-    <details><summary>Как забронировать напрямую?</summary><p>Напишите нам на frederic.joly@ethikk-immo.fr или позвоните по номеру +33 6 15 53 51 99: мы сообщим свободные даты и забронируем напрямую, на 15 % дешевле, чем на платформах. Онлайн-бронирование скоро появится.</p></details>
+    <details><summary>Как забронировать напрямую?</summary><p>Нажмите кнопку «Посмотреть свободные даты»: выберите даты и забронируйте онлайн на защищённой платформе нашей партнёрской консьерж-службы, до 15 % дешевле, чем на платформах. Можно также написать нам на frederic.joly@ethikk-immo.fr или позвонить по номеру +33 6 15 53 51 99.</p></details>
   </div>
 </div></section>
 
@@ -438,15 +438,17 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
 .book-band .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:24px 48px;align-items:center}
 .book-band p{color:#cfd6c4;font-size:17px;margin:12px 0 0}
 .book-band .btn{min-height:56px;font-size:18px;padding:0 32px}
+.book-band .bookc .btn:not(.main){background:transparent;color:#f3ede2;border:1px solid #9fb092;min-height:48px;font-size:16px;padding:0 22px}
+.book-band .bookc .btn:not(.main):hover{background:rgba(255,255,255,.08)}
 .bookc{display:flex;flex-wrap:wrap;gap:12px}
 @media(max-width:700px){.book-band .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band book-band" id="reserver"><div class="wrap">
   <div>
     <h2>Забронируйте апартаменты в Лурде напрямую</h2>
-    <p>Онлайн-бронирование появится совсем скоро. А пока напишите нам или позвоните, чтобы узнать свободные даты и забронировать напрямую: вы платите на 15 % меньше, чем на платформах бронирования.</p>
+    <p>Посмотрите календарь, выберите даты и забронируйте онлайн на защищённой платформе нашей партнёрской консьерж-службы: до 15 % дешевле, чем на платформах бронирования. Есть вопросы? Напишите или позвоните нам.</p>
   </div>
-  <div class="bookc"><a class="btn" href="mailto:frederic.joly@ethikk-immo.fr">Написать нам</a><a class="btn" href="tel:+33615535199">+33 6 15 53 51 99</a></div>
+  <div class="bookc"><a class="btn book main" href="#reserver">Посмотреть свободные даты</a><a class="btn" href="mailto:frederic.joly@ethikk-immo.fr">Написать нам</a><a class="btn" href="tel:+33615535199">+33 6 15 53 51 99</a></div>
 </div></section>
 
 <style>
@@ -464,7 +466,7 @@ footer a{color:#e9dcc6}
 <script>
 {
   // Collez ici le lien de réservation directe fourni par la conciergerie (Hostaway)
-  const RESERVATION = "";
+  const RESERVATION = "https://reservation.etikconciergerie.fr/listings/566686";
 
   if (RESERVATION) {
     for (const a of document.querySelectorAll('a.book')) { a.href = RESERVATION; a.target = "_blank"; a.rel = "noopener"; }

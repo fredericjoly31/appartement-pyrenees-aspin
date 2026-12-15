@@ -54,7 +54,7 @@
     {"@type": "Question", "name": "यह हॉलिडे होम है या अपार्टमेंट?", "acceptedAnswer": {"@type": "Answer", "text": "120 m² का पूरा अपार्टमेंट, जो हॉलिडे होम की तरह किराए पर दिया जाता है: बड़ी सुसज्जित रसोई, बैठक, 10 लोगों का भोजन क्षेत्र, नज़ारे वाली बालकनी और स्वयं चेक-इन।"}},
     {"@type": "Question", "name": "क्या कई कारों के लिए पार्किंग है?", "acceptedAnswer": {"@type": "Answer", "text": "हाँ, पार्किंग मुफ़्त है और उसमें कई कारें आ सकती हैं, समूहों के लिए सुविधाजनक।"}},
     {"@type": "Question", "name": "क्या पालतू जानवर ला सकते हैं?", "acceptedAnswer": {"@type": "Answer", "text": "हाँ, पालतू जानवरों का स्वागत है।"}},
-    {"@type": "Question", "name": "सीधी बुकिंग कैसे करें?", "acceptedAnswer": {"@type": "Answer", "text": "हमें frederic.joly@ethikk-immo.fr पर लिखें या +33 6 15 53 51 99 पर कॉल करें: हम आपको उपलब्ध तारीखें बताएँगे और प्लेटफ़ॉर्म से 15% सस्ते में सीधे बुकिंग करेंगे। ऑनलाइन बुकिंग जल्द ही उपलब्ध होगी।"}}
+    {"@type": "Question", "name": "सीधी बुकिंग कैसे करें?", "acceptedAnswer": {"@type": "Answer", "text": "“उपलब्धता देखें” बटन से: अपनी तारीखें चुनें और हमारी साझेदार कंसीयर्ज सेवा के सुरक्षित प्लेटफ़ॉर्म पर ऑनलाइन बुक करें, प्लेटफ़ॉर्म से 15% तक सस्ता। आप हमें frederic.joly@ethikk-immo.fr पर लिख भी सकते हैं या +33 6 15 53 51 99 पर कॉल कर सकते हैं।"}}
   ]
 }
 </script>
@@ -192,7 +192,7 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
         </ul>
         <div class="cta">
           <a class="btn book" href="#reserver">उपलब्धता देखें</a>
-          <small>सीधे बुक करें: प्लेटफ़ॉर्म से 15% सस्ता</small>
+          <small>सीधे बुक करें: प्लेटफ़ॉर्म से 15% तक सस्ता</small>
         </div>
       </div>
     </div>
@@ -426,7 +426,7 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
     <details><summary>यह हॉलिडे होम है या अपार्टमेंट?</summary><p>120 m² का पूरा अपार्टमेंट, जो हॉलिडे होम की तरह किराए पर दिया जाता है: बड़ी सुसज्जित रसोई, बैठक, 10 लोगों का भोजन क्षेत्र, नज़ारे वाली बालकनी और स्वयं चेक-इन।</p></details>
     <details><summary>क्या कई कारों के लिए पार्किंग है?</summary><p>हाँ, पार्किंग मुफ़्त है और उसमें कई कारें आ सकती हैं, समूहों के लिए सुविधाजनक।</p></details>
     <details><summary>क्या पालतू जानवर ला सकते हैं?</summary><p>हाँ, पालतू जानवरों का स्वागत है।</p></details>
-    <details><summary>सीधी बुकिंग कैसे करें?</summary><p>हमें frederic.joly@ethikk-immo.fr पर लिखें या +33 6 15 53 51 99 पर कॉल करें: हम आपको उपलब्ध तारीखें बताएँगे और प्लेटफ़ॉर्म से 15% सस्ते में सीधे बुकिंग करेंगे। ऑनलाइन बुकिंग जल्द ही उपलब्ध होगी।</p></details>
+    <details><summary>सीधी बुकिंग कैसे करें?</summary><p>“उपलब्धता देखें” बटन से: अपनी तारीखें चुनें और हमारी साझेदार कंसीयर्ज सेवा के सुरक्षित प्लेटफ़ॉर्म पर ऑनलाइन बुक करें, प्लेटफ़ॉर्म से 15% तक सस्ता। आप हमें frederic.joly@ethikk-immo.fr पर लिख भी सकते हैं या +33 6 15 53 51 99 पर कॉल कर सकते हैं।</p></details>
   </div>
 </div></section>
 
@@ -438,15 +438,17 @@ footer .langs a[aria-current]{background:none;color:#fff;text-decoration:none;fo
 .book-band .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:24px 48px;align-items:center}
 .book-band p{color:#cfd6c4;font-size:17px;margin:12px 0 0}
 .book-band .btn{min-height:56px;font-size:18px;padding:0 32px}
+.book-band .bookc .btn:not(.main){background:transparent;color:#f3ede2;border:1px solid #9fb092;min-height:48px;font-size:16px;padding:0 22px}
+.book-band .bookc .btn:not(.main):hover{background:rgba(255,255,255,.08)}
 .bookc{display:flex;flex-wrap:wrap;gap:12px}
 @media(max-width:700px){.book-band .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band book-band" id="reserver"><div class="wrap">
   <div>
     <h2>लूर्द में अपना अपार्टमेंट सीधे बुक करें</h2>
-    <p>ऑनलाइन बुकिंग बहुत जल्द आ रही है। तब तक उपलब्धता जानने और सीधे बुक करने के लिए हमें लिखें या कॉल करें: आप बुकिंग प्लेटफ़ॉर्म से 15% कम भुगतान करते हैं।</p>
+    <p>कैलेंडर देखें, अपनी तारीखें चुनें और हमारी साझेदार कंसीयर्ज सेवा के सुरक्षित प्लेटफ़ॉर्म पर ऑनलाइन बुक करें: बुकिंग प्लेटफ़ॉर्म से 15% तक सस्ता। कोई सवाल? हमें लिखें या कॉल करें।</p>
   </div>
-  <div class="bookc"><a class="btn" href="mailto:frederic.joly@ethikk-immo.fr">हमें लिखें</a><a class="btn" href="tel:+33615535199">+33 6 15 53 51 99</a></div>
+  <div class="bookc"><a class="btn book main" href="#reserver">उपलब्धता देखें</a><a class="btn" href="mailto:frederic.joly@ethikk-immo.fr">हमें लिखें</a><a class="btn" href="tel:+33615535199">+33 6 15 53 51 99</a></div>
 </div></section>
 
 <style>
@@ -464,7 +466,7 @@ footer a{color:#e9dcc6}
 <script>
 {
   // Collez ici le lien de réservation directe fourni par la conciergerie (Hostaway)
-  const RESERVATION = "";
+  const RESERVATION = "https://reservation.etikconciergerie.fr/listings/566686";
 
   if (RESERVATION) {
     for (const a of document.querySelectorAll('a.book')) { a.href = RESERVATION; a.target = "_blank"; a.rel = "noopener"; }
